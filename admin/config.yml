@@ -18,6 +18,7 @@ collections:
           - name: "sacs"
             label: "Sacs"
             widget: "list"
+            summary: "{{fields.nom}} — {{fields.prix_classique}} DH"
             fields:
               - { name: "nom", label: "Nom", widget: "string" }
               - { name: "prix_classique", label: "Prix Classique (DH)", widget: "number", value_type: "int" }
@@ -37,6 +38,7 @@ collections:
           - name: "sandales"
             label: "Sandales"
             widget: "list"
+            summary: "{{fields.nom}} — {{fields.prix}} DH"
             fields:
               - name: "section"
                 label: "Section"
