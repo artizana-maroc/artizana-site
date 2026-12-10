@@ -51,20 +51,23 @@ collections:
                 label: "Section"
                 widget: "select"
                 options:
-                  - { label: "SAHARA Femme — les couleurs (photos réelles, en haut)", value: "couleurs" }
-                  - { label: "SAHARA Homme — modèle fermé tressé", value: "homme" }
-                  - { label: "SAHARA Homme — modèle classique porté", value: "portees-homme" }
-                  - { label: "SAHARA Femme — couleurs portées", value: "portees-femme" }
-                  - { label: "Duo, Couple & Famille", value: "duo-famille" }
-                  - { label: "Designs tissés", value: "designs" }
+                  - { label: "Femmes", value: "femmes" }
+                  - { label: "Hommes", value: "hommes" }
+                  - { label: "Enfants", value: "enfants" }
               - name: "groupe"
-                label: "Groupe (section Femme seulement)"
+                label: "Groupe"
                 widget: "select"
                 required: false
                 options:
-                  - { label: "Couleurs unies", value: "unies" }
-                  - { label: "Multicolores", value: "multicolores" }
-                  - { label: "Modèles spéciaux", value: "speciaux" }
+                  - { label: "Femmes - Couleurs unies", value: "unies" }
+                  - { label: "Femmes - Multicolores", value: "multicolores" }
+                  - { label: "Femmes - Modeles speciaux", value: "speciaux" }
+                  - { label: "Femmes - Couleurs portees", value: "portees" }
+                  - { label: "Femmes - Designs tisses", value: "designs" }
+                  - { label: "Hommes - Modele ferme tresse", value: "ferme" }
+                  - { label: "Hommes - Modele classique porte", value: "classique" }
+                  - { label: "Enfants - Modeles enfant", value: "enfant" }
+                  - { label: "Enfants - Duos et Famille", value: "duo" }
               - { name: "nom", label: "Nom", widget: "string" }
               - { name: "prix", label: "Prix (DH)", widget: "number", value_type: "int" }
               - { name: "tailles", label: "Pointures", widget: "string" }
