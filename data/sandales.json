@@ -411,9 +411,8 @@
       "nom": "SAHARA Homme — Camel",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "/assets/sahara-homme-camel-studio.jpg",
+      "image": "/assets/sahara-homme-camel.jpg",
       "galerie": [
-        "/assets/sahara-homme-camel-studio.jpg",
         "/assets/sahara-homme-camel.jpg"
       ],
       "description": "Daim camel chaud, tressage assorti et lacets en cordon beige — la couleur du désert.",
@@ -426,9 +425,8 @@
       "nom": "SAHARA Homme — Chocolat",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "/assets/sahara-homme-chocolat-studio.jpg",
+      "image": "/assets/sahara-homme-chocolat.jpg",
       "galerie": [
-        "/assets/sahara-homme-chocolat-studio.jpg",
         "/assets/sahara-homme-chocolat.jpg"
       ],
       "description": "Daim chocolat profond, tressage foncé et lacets en cordon beige — riche et intemporel.",
@@ -441,9 +439,8 @@
       "nom": "SAHARA Homme — Noir",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "/assets/sahara-homme-noir-studio.jpg",
+      "image": "/assets/sahara-homme-noir.jpg",
       "galerie": [
-        "/assets/sahara-homme-noir-studio.jpg",
         "/assets/sahara-homme-noir.jpg",
         "/assets/sahara-homme-noir-2.jpg"
       ],
@@ -457,9 +454,8 @@
       "nom": "SAHARA Homme — Gris",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "/assets/sahara-homme-gris-studio.jpg",
+      "image": "/assets/sahara-homme-gris.jpg",
       "galerie": [
-        "/assets/sahara-homme-gris-studio.jpg",
         "/assets/sahara-homme-gris.jpg",
         "/assets/sahara-homme-gris-2.jpg"
       ],
@@ -473,9 +469,8 @@
       "nom": "SAHARA Homme — Bleu Roi",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "/assets/sahara-homme-bleu-roi-studio.jpg",
+      "image": "/assets/sahara-homme-bleu-roi.jpg",
       "galerie": [
-        "/assets/sahara-homme-bleu-roi-studio.jpg",
         "/assets/sahara-homme-bleu-roi.jpg"
       ],
       "description": "Daim bleu royal éclatant, tressage assorti et lacets en cordon beige — la couleur signature du modèle fermé.",
@@ -488,9 +483,8 @@
       "nom": "SAHARA Homme — Turquoise",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "/assets/sahara-homme-turquoise-studio.jpg",
+      "image": "/assets/sahara-homme-turquoise.jpg",
       "galerie": [
-        "/assets/sahara-homme-turquoise-studio.jpg",
         "/assets/sahara-homme-turquoise.jpg"
       ],
       "description": "Daim turquoise profond, tressage assorti et lacets en cordon beige — frais comme l’eau des oasis.",
@@ -503,9 +497,8 @@
       "nom": "SAHARA Homme — Turquoise Clair",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "/assets/sahara-homme-turquoise-clair-studio.jpg",
+      "image": "/assets/sahara-homme-turquoise-clair.jpg",
       "galerie": [
-        "/assets/sahara-homme-turquoise-clair-studio.jpg",
         "/assets/sahara-homme-turquoise-clair.jpg"
       ],
       "description": "Daim turquoise clair, tressage assorti et lacets en cordon beige — la version lumineuse du modèle fermé.",
@@ -518,11 +511,9 @@
       "nom": "SAHARA Homme Classique — Beige Sable",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "/assets/sahara-homme-classique-beige-sable-studio.jpg",
+      "image": "/assets/porte-homme-beige.jpg",
       "galerie": [
-        "/assets/sahara-homme-classique-beige-sable-studio.jpg",
-        "/assets/porte-homme-beige.jpg",
-        "/assets/porte-homme-beige-studio.jpg"
+        "/assets/porte-homme-beige.jpg"
       ],
       "description": "Daim beige sable, tressage assorti et lacets en cordon beige — la neutre qui va avec tout.",
       "bouton": "Commander ce modèle",
@@ -534,9 +525,8 @@
       "nom": "SAHARA Homme Classique — Camel",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "/assets/sahara-homme-classique-camel-studio.jpg",
+      "image": "/assets/porte-homme-camel-1.jpg",
       "galerie": [
-        "/assets/sahara-homme-classique-camel-studio.jpg",
         "/assets/porte-homme-camel-1.jpg",
         "/assets/porte-homme-camel-2.jpg"
       ],
@@ -550,9 +540,8 @@
       "nom": "SAHARA Homme Classique — Marron",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "/assets/sahara-homme-classique-marron-studio.jpg",
+      "image": "/assets/porte-homme-marron-1.jpg",
       "galerie": [
-        "/assets/sahara-homme-classique-marron-studio.jpg",
         "/assets/porte-homme-marron-1.jpg",
         "/assets/porte-homme-marron-2.jpg"
       ],
@@ -566,9 +555,8 @@
       "nom": "SAHARA Homme Classique — Noir",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "/assets/sahara-homme-classique-noir-studio.jpg",
+      "image": "/assets/porte-homme-noir-1.jpg",
       "galerie": [
-        "/assets/sahara-homme-classique-noir-studio.jpg",
         "/assets/porte-homme-noir-1.jpg",
         "/assets/porte-homme-noir-2.jpg",
         "/assets/porte-homme-noir-3.jpg"
@@ -583,9 +571,8 @@
       "nom": "SAHARA Homme Classique — Bleu Majorelle",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "/assets/sahara-homme-classique-bleu-majorelle-studio.jpg",
+      "image": "/assets/porte-homme-bleu-majorelle.jpg",
       "galerie": [
-        "/assets/sahara-homme-classique-bleu-majorelle-studio.jpg",
         "/assets/porte-homme-bleu-majorelle.jpg"
       ],
       "description": "Daim bleu Majorelle profond, siglé SAHARA, lacets noirs en cordon tissé.",
@@ -598,9 +585,8 @@
       "nom": "SAHARA Homme Classique — Bleu Roi",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "/assets/sahara-homme-classique-bleu-roi-studio.jpg",
+      "image": "/assets/porte-homme-bleu-roi.jpg",
       "galerie": [
-        "/assets/sahara-homme-classique-bleu-roi-studio.jpg",
         "/assets/porte-homme-bleu-roi.jpg"
       ],
       "description": "Daim bleu roi vif, ici porté avec les chaussettes assorties — le look complet, du pied à la cheville.",
@@ -613,9 +599,8 @@
       "nom": "SAHARA Homme Classique — Jaune Sahara",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "/assets/sahara-homme-classique-jaune-sahara-studio.jpg",
+      "image": "/assets/porte-homme-jaune-1.jpg",
       "galerie": [
-        "/assets/sahara-homme-classique-jaune-sahara-studio.jpg",
         "/assets/porte-homme-jaune-1.jpg",
         "/assets/porte-homme-jaune-2.jpg",
         "/assets/porte-homme-jaune-3.jpg"
@@ -630,9 +615,8 @@
       "nom": "SAHARA Homme Classique — Rouge",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "/assets/sahara-homme-classique-rouge-studio.jpg",
+      "image": "/assets/porte-homme-rouge.jpg",
       "galerie": [
-        "/assets/sahara-homme-classique-rouge-studio.jpg",
         "/assets/porte-homme-rouge.jpg"
       ],
       "description": "Daim rouge vif, lacets écrus — la plus audacieuse des classiques.",
