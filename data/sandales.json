@@ -239,8 +239,9 @@
       "nom": "SAHARA Femme — Sauge",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "/assets/porte-femme-sauge.jpg",
+      "image": "/assets/sahara-femme-sauge-studio.jpg",
       "galerie": [
+        "/assets/sahara-femme-sauge-studio.jpg",
         "/assets/porte-femme-sauge.jpg"
       ],
       "description": "Daim vert sauge, lanières crème — la nature à tes pieds.",
@@ -253,8 +254,9 @@
       "nom": "SAHARA Femme — Noir & Or",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "/assets/porte-femme-noir-or.jpg",
+      "image": "/assets/sahara-femme-noir-or-studio.jpg",
       "galerie": [
+        "/assets/sahara-femme-noir-or-studio.jpg",
         "/assets/porte-femme-noir-or.jpg"
       ],
       "description": "Daim noir et lanières tissées dorées — la plus couture des SAHARA femme.",
@@ -267,8 +269,9 @@
       "nom": "SAHARA Femme — Bleu Poudre",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "/assets/porte-femme-bleu-poudre.jpg",
+      "image": "/assets/sahara-femme-bleu-poudre-studio.jpg",
       "galerie": [
+        "/assets/sahara-femme-bleu-poudre-studio.jpg",
         "/assets/porte-femme-bleu-poudre.jpg"
       ],
       "description": "Daim bleu poudre, lanières crème et grises — douce et fraîche.",
@@ -281,8 +284,9 @@
       "nom": "SAHARA Femme — Corail",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "/assets/porte-femme-corail.jpg",
+      "image": "/assets/sahara-femme-corail-studio.jpg",
       "galerie": [
+        "/assets/sahara-femme-corail-studio.jpg",
         "/assets/porte-femme-corail.jpg"
       ],
       "description": "Daim corail, lanières crème et beige — le soleil sur la peau.",
@@ -295,8 +299,9 @@
       "nom": "SAHARA Femme — Lavande",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "/assets/porte-femme-lavande.jpg",
+      "image": "/assets/sahara-femme-lavande-studio.jpg",
       "galerie": [
+        "/assets/sahara-femme-lavande-studio.jpg",
         "/assets/porte-femme-lavande.jpg"
       ],
       "description": "Daim lavande, lanières crème et taupe — tendre et originale.",
@@ -309,8 +314,9 @@
       "nom": "Noir Classique",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "/assets/sandale-noir-classique.jpg",
+      "image": "/assets/noir-classique-studio.jpg",
       "galerie": [
+        "/assets/noir-classique-studio.jpg",
         "/assets/sandale-noir-classique.jpg"
       ],
       "description": "Le noir intemporel : la SAHARA classique dans sa version la plus pure.",
@@ -323,8 +329,9 @@
       "nom": "La Noir & Blanc",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "/assets/sandale-la-noir-blanc.jpg",
+      "image": "/assets/la-noir-blanc-studio.jpg",
       "galerie": [
+        "/assets/la-noir-blanc-studio.jpg",
         "/assets/sandale-la-noir-blanc.jpg"
       ],
       "description": "Noir et blanc tressés, contraste couture.",
@@ -337,8 +344,9 @@
       "nom": "L'Émeraude",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "/assets/sandale-emeraude-studio.jpg",
+      "image": "/assets/l-emeraude-studio.jpg",
       "galerie": [
+        "/assets/l-emeraude-studio.jpg",
         "/assets/sandale-emeraude-studio.jpg",
         "/assets/porte-emeraude.jpg",
         "/assets/sandale-emeraude.jpg"
@@ -353,8 +361,9 @@
       "nom": "La Champagne",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "/assets/porte-la-champagne.jpg",
+      "image": "/assets/la-champagne-studio.jpg",
       "galerie": [
+        "/assets/la-champagne-studio.jpg",
         "/assets/porte-la-champagne.jpg",
         "/assets/sandale-la-champagne.jpg"
       ],
@@ -368,8 +377,9 @@
       "nom": "La Bordeaux",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "/assets/porte-la-bordeaux.jpg",
+      "image": "/assets/la-bordeaux-studio.jpg",
       "galerie": [
+        "/assets/la-bordeaux-studio.jpg",
         "/assets/porte-la-bordeaux.jpg",
         "/assets/sandale-la-bordeaux.jpg"
       ],
@@ -383,8 +393,9 @@
       "nom": "La Douce",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "/assets/porte-la-douce-1.jpg",
+      "image": "/assets/la-douce-studio.jpg",
       "galerie": [
+        "/assets/la-douce-studio.jpg",
         "/assets/porte-la-douce-1.jpg",
         "/assets/porte-la-douce-2.jpg",
         "/assets/porte-la-douce-3.jpg",
@@ -400,8 +411,9 @@
       "nom": "SAHARA Homme — Camel",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "/assets/sahara-homme-camel.jpg",
+      "image": "/assets/sahara-homme-camel-studio.jpg",
       "galerie": [
+        "/assets/sahara-homme-camel-studio.jpg",
         "/assets/sahara-homme-camel.jpg"
       ],
       "description": "Daim camel chaud, tressage assorti et lacets en cordon beige — la couleur du désert.",
@@ -414,8 +426,9 @@
       "nom": "SAHARA Homme — Chocolat",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "/assets/sahara-homme-chocolat.jpg",
+      "image": "/assets/sahara-homme-chocolat-studio.jpg",
       "galerie": [
+        "/assets/sahara-homme-chocolat-studio.jpg",
         "/assets/sahara-homme-chocolat.jpg"
       ],
       "description": "Daim chocolat profond, tressage foncé et lacets en cordon beige — riche et intemporel.",
@@ -428,11 +441,11 @@
       "nom": "SAHARA Homme — Noir",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "/assets/sahara-homme-noir.jpg",
+      "image": "/assets/sahara-homme-noir-studio.jpg",
       "galerie": [
+        "/assets/sahara-homme-noir-studio.jpg",
         "/assets/sahara-homme-noir.jpg",
-        "/assets/sahara-homme-noir-2.jpg",
-        "/assets/sahara-homme-noir-studio.jpg"
+        "/assets/sahara-homme-noir-2.jpg"
       ],
       "description": "Daim noir, tressage noir et lacets en cordon beige — le modèle fermé des hommes, élégant et robuste. Aussi porté avec chaussettes assorties (photo 2).",
       "bouton": "Commander ce modèle",
@@ -444,11 +457,11 @@
       "nom": "SAHARA Homme — Gris",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "/assets/sahara-homme-gris.jpg",
+      "image": "/assets/sahara-homme-gris-studio.jpg",
       "galerie": [
+        "/assets/sahara-homme-gris-studio.jpg",
         "/assets/sahara-homme-gris.jpg",
-        "/assets/sahara-homme-gris-2.jpg",
-        "/assets/sahara-homme-gris-studio.jpg"
+        "/assets/sahara-homme-gris-2.jpg"
       ],
       "description": "Daim gris anthracite, tressage noir et lacets en cordon beige — discret, il va avec tout.",
       "bouton": "Commander ce modèle",
@@ -460,8 +473,9 @@
       "nom": "SAHARA Homme — Bleu Roi",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "/assets/sahara-homme-bleu-roi.jpg",
+      "image": "/assets/sahara-homme-bleu-roi-studio.jpg",
       "galerie": [
+        "/assets/sahara-homme-bleu-roi-studio.jpg",
         "/assets/sahara-homme-bleu-roi.jpg"
       ],
       "description": "Daim bleu royal éclatant, tressage assorti et lacets en cordon beige — la couleur signature du modèle fermé.",
@@ -474,8 +488,9 @@
       "nom": "SAHARA Homme — Turquoise",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "/assets/sahara-homme-turquoise.jpg",
+      "image": "/assets/sahara-homme-turquoise-studio.jpg",
       "galerie": [
+        "/assets/sahara-homme-turquoise-studio.jpg",
         "/assets/sahara-homme-turquoise.jpg"
       ],
       "description": "Daim turquoise profond, tressage assorti et lacets en cordon beige — frais comme l’eau des oasis.",
@@ -488,8 +503,9 @@
       "nom": "SAHARA Homme — Turquoise Clair",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "/assets/sahara-homme-turquoise-clair.jpg",
+      "image": "/assets/sahara-homme-turquoise-clair-studio.jpg",
       "galerie": [
+        "/assets/sahara-homme-turquoise-clair-studio.jpg",
         "/assets/sahara-homme-turquoise-clair.jpg"
       ],
       "description": "Daim turquoise clair, tressage assorti et lacets en cordon beige — la version lumineuse du modèle fermé.",
@@ -502,8 +518,9 @@
       "nom": "SAHARA Homme Classique — Beige Sable",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "/assets/porte-homme-beige.jpg",
+      "image": "/assets/sahara-homme-classique-beige-sable-studio.jpg",
       "galerie": [
+        "/assets/sahara-homme-classique-beige-sable-studio.jpg",
         "/assets/porte-homme-beige.jpg",
         "/assets/porte-homme-beige-studio.jpg"
       ],
@@ -517,8 +534,9 @@
       "nom": "SAHARA Homme Classique — Camel",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "/assets/porte-homme-camel-1.jpg",
+      "image": "/assets/sahara-homme-classique-camel-studio.jpg",
       "galerie": [
+        "/assets/sahara-homme-classique-camel-studio.jpg",
         "/assets/porte-homme-camel-1.jpg",
         "/assets/porte-homme-camel-2.jpg"
       ],
@@ -532,8 +550,9 @@
       "nom": "SAHARA Homme Classique — Marron",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "/assets/porte-homme-marron-1.jpg",
+      "image": "/assets/sahara-homme-classique-marron-studio.jpg",
       "galerie": [
+        "/assets/sahara-homme-classique-marron-studio.jpg",
         "/assets/porte-homme-marron-1.jpg",
         "/assets/porte-homme-marron-2.jpg"
       ],
@@ -547,8 +566,9 @@
       "nom": "SAHARA Homme Classique — Noir",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "/assets/porte-homme-noir-1.jpg",
+      "image": "/assets/sahara-homme-classique-noir-studio.jpg",
       "galerie": [
+        "/assets/sahara-homme-classique-noir-studio.jpg",
         "/assets/porte-homme-noir-1.jpg",
         "/assets/porte-homme-noir-2.jpg",
         "/assets/porte-homme-noir-3.jpg"
@@ -563,8 +583,9 @@
       "nom": "SAHARA Homme Classique — Bleu Majorelle",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "/assets/porte-homme-bleu-majorelle.jpg",
+      "image": "/assets/sahara-homme-classique-bleu-majorelle-studio.jpg",
       "galerie": [
+        "/assets/sahara-homme-classique-bleu-majorelle-studio.jpg",
         "/assets/porte-homme-bleu-majorelle.jpg"
       ],
       "description": "Daim bleu Majorelle profond, siglé SAHARA, lacets noirs en cordon tissé.",
@@ -577,8 +598,9 @@
       "nom": "SAHARA Homme Classique — Bleu Roi",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "/assets/porte-homme-bleu-roi.jpg",
+      "image": "/assets/sahara-homme-classique-bleu-roi-studio.jpg",
       "galerie": [
+        "/assets/sahara-homme-classique-bleu-roi-studio.jpg",
         "/assets/porte-homme-bleu-roi.jpg"
       ],
       "description": "Daim bleu roi vif, ici porté avec les chaussettes assorties — le look complet, du pied à la cheville.",
@@ -591,8 +613,9 @@
       "nom": "SAHARA Homme Classique — Jaune Sahara",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "/assets/porte-homme-jaune-1.jpg",
+      "image": "/assets/sahara-homme-classique-jaune-sahara-studio.jpg",
       "galerie": [
+        "/assets/sahara-homme-classique-jaune-sahara-studio.jpg",
         "/assets/porte-homme-jaune-1.jpg",
         "/assets/porte-homme-jaune-2.jpg",
         "/assets/porte-homme-jaune-3.jpg"
@@ -607,8 +630,9 @@
       "nom": "SAHARA Homme Classique — Rouge",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "/assets/porte-homme-rouge.jpg",
+      "image": "/assets/sahara-homme-classique-rouge-studio.jpg",
       "galerie": [
+        "/assets/sahara-homme-classique-rouge-studio.jpg",
         "/assets/porte-homme-rouge.jpg"
       ],
       "description": "Daim rouge vif, lacets écrus — la plus audacieuse des classiques.",
@@ -633,11 +657,96 @@
     },
     {
       "section": "enfants",
+      "groupe": "enfant",
+      "nom": "SAHARA Enfant — Fuchsia",
+      "prix": 299,
+      "tailles": "Enfant (petites pointures)",
+      "image": "/assets/sahara-enfant-fuchsia-studio.jpg",
+      "galerie": [
+        "/assets/sahara-enfant-fuchsia-studio.jpg"
+      ],
+      "description": "Le modèle enfant de la SAHARA : daim fuchsia éclatant, large bride avec boucle d’orteil, lacets en cordon noir et semelle intérieure siglée SAHARA — porté, dans la même position que les modèles femme. 299 DH la paire.",
+      "bouton": "Commander ce modèle",
+      "lien_whatsapp": "https://wa.me/212708960628?text=Bonjour%20Artizana%2C%20je%20veux%20commander%20la%20SAHARA%20Enfant%20%E2%80%94%20Fuchsia%20%28299%20DH%20la%20paire%29.%0APointure%20enfant%20%3A%20%0AMerci%20%21"
+    },
+    {
+      "section": "enfants",
+      "groupe": "enfant",
+      "nom": "SAHARA Enfant — Rouge Multicolore",
+      "prix": 345,
+      "tailles": "Enfant (petites pointures)",
+      "image": "/assets/sahara-enfant-rouge-multicolore-studio.jpg",
+      "galerie": [
+        "/assets/sahara-enfant-rouge-multicolore-studio.jpg"
+      ],
+      "description": "Le modèle enfant de la SAHARA : daim rouge vif, nœuds multicolores, large bride avec boucle d’orteil, lacets en cordon noir et semelle intérieure siglée SAHARA — porté, dans la même position que les modèles femme. 345 DH la paire.",
+      "bouton": "Commander ce modèle",
+      "lien_whatsapp": "https://wa.me/212708960628?text=Bonjour%20Artizana%2C%20je%20veux%20commander%20la%20SAHARA%20Enfant%20%E2%80%94%20Rouge%20Multicolore%20%28345%20DH%20la%20paire%29.%0APointure%20enfant%20%3A%20%0AMerci%20%21"
+    },
+    {
+      "section": "enfants",
+      "groupe": "enfant",
+      "nom": "SAHARA Enfant — Jaune Moutarde",
+      "prix": 299,
+      "tailles": "Enfant (petites pointures)",
+      "image": "/assets/sahara-enfant-jaune-moutarde-studio.jpg",
+      "galerie": [
+        "/assets/sahara-enfant-jaune-moutarde-studio.jpg"
+      ],
+      "description": "Le modèle enfant de la SAHARA : daim jaune moutarde, large bride avec boucle d’orteil, lacets en cordon noir et semelle intérieure siglée SAHARA — porté, dans la même position que les modèles femme. 299 DH la paire.",
+      "bouton": "Commander ce modèle",
+      "lien_whatsapp": "https://wa.me/212708960628?text=Bonjour%20Artizana%2C%20je%20veux%20commander%20la%20SAHARA%20Enfant%20%E2%80%94%20Jaune%20Moutarde%20%28299%20DH%20la%20paire%29.%0APointure%20enfant%20%3A%20%0AMerci%20%21"
+    },
+    {
+      "section": "enfants",
+      "groupe": "enfant",
+      "nom": "SAHARA Enfant — Noir",
+      "prix": 299,
+      "tailles": "Enfant (petites pointures)",
+      "image": "/assets/sahara-enfant-noir-studio.jpg",
+      "galerie": [
+        "/assets/sahara-enfant-noir-studio.jpg"
+      ],
+      "description": "Le modèle enfant de la SAHARA : daim noir profond, large bride avec boucle d’orteil, lacets en cordon noir et semelle intérieure siglée SAHARA — porté, dans la même position que les modèles femme. 299 DH la paire.",
+      "bouton": "Commander ce modèle",
+      "lien_whatsapp": "https://wa.me/212708960628?text=Bonjour%20Artizana%2C%20je%20veux%20commander%20la%20SAHARA%20Enfant%20%E2%80%94%20Noir%20%28299%20DH%20la%20paire%29.%0APointure%20enfant%20%3A%20%0AMerci%20%21"
+    },
+    {
+      "section": "enfants",
+      "groupe": "enfant",
+      "nom": "SAHARA Enfant — Bleu Ciel",
+      "prix": 299,
+      "tailles": "Enfant (petites pointures)",
+      "image": "/assets/sahara-enfant-bleu-ciel-studio.jpg",
+      "galerie": [
+        "/assets/sahara-enfant-bleu-ciel-studio.jpg"
+      ],
+      "description": "Le modèle enfant de la SAHARA : daim bleu ciel clair, large bride avec boucle d’orteil, lacets en cordon noir et semelle intérieure siglée SAHARA — porté, dans la même position que les modèles femme. 299 DH la paire.",
+      "bouton": "Commander ce modèle",
+      "lien_whatsapp": "https://wa.me/212708960628?text=Bonjour%20Artizana%2C%20je%20veux%20commander%20la%20SAHARA%20Enfant%20%E2%80%94%20Bleu%20Ciel%20%28299%20DH%20la%20paire%29.%0APointure%20enfant%20%3A%20%0AMerci%20%21"
+    },
+    {
+      "section": "enfants",
+      "groupe": "enfant",
+      "nom": "SAHARA Enfant — Violet",
+      "prix": 299,
+      "tailles": "Enfant (petites pointures)",
+      "image": "/assets/sahara-enfant-violet-studio.jpg",
+      "galerie": [
+        "/assets/sahara-enfant-violet-studio.jpg"
+      ],
+      "description": "Le modèle enfant de la SAHARA : daim violet profond, large bride avec boucle d’orteil, lacets en cordon noir et semelle intérieure siglée SAHARA — porté, dans la même position que les modèles femme. 299 DH la paire.",
+      "bouton": "Commander ce modèle",
+      "lien_whatsapp": "https://wa.me/212708960628?text=Bonjour%20Artizana%2C%20je%20veux%20commander%20la%20SAHARA%20Enfant%20%E2%80%94%20Violet%20%28299%20DH%20la%20paire%29.%0APointure%20enfant%20%3A%20%0AMerci%20%21"
+    },
+    {
+      "section": "enfants",
       "nom": "Duo Noir & Blanc — Parent & Enfant",
       "prix": 499,
       "tailles": "EU 30 à 45",
-      "image": "/assets/porte-duo-noir-blanc.jpg",
+      "image": "/assets/duo-noir-blanc-parent-enfant-studio.jpg",
       "galerie": [
+        "/assets/duo-noir-blanc-parent-enfant-studio.jpg",
         "/assets/porte-duo-noir-blanc.jpg"
       ],
       "description": "Le même modèle noir & blanc pour l’adulte et l’enfant — le duo qui fait fondre — 499 DH le duo (adulte + enfant).",
@@ -650,8 +759,9 @@
       "nom": "Duo Couple — Lui & Elle",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "/assets/porte-couple-1.jpg",
+      "image": "/assets/duo-couple-lui-elle-studio.jpg",
       "galerie": [
+        "/assets/duo-couple-lui-elle-studio.jpg",
         "/assets/porte-couple-1.jpg",
         "/assets/porte-couple-2.jpg"
       ],
@@ -665,8 +775,9 @@
       "nom": "Trio Famille",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "/assets/porte-famille-trois.jpg",
+      "image": "/assets/trio-famille-studio.jpg",
       "galerie": [
+        "/assets/trio-famille-studio.jpg",
         "/assets/porte-famille-trois.jpg"
       ],
       "description": "Papa, maman et enfant en SAHARA : le noir fermé, la multicolore et la rose poudré, réunis sur une photo.",
@@ -679,8 +790,9 @@
       "nom": "Duo Parent & Enfant — Sauge",
       "prix": 499,
       "tailles": "Adulte 42 · Enfant 26 (autres pointures sur commande)",
-      "image": "/assets/duo-sauge.jpg",
+      "image": "/assets/duo-parent-enfant-sauge-studio.jpg",
       "galerie": [
+        "/assets/duo-parent-enfant-sauge-studio.jpg",
         "/assets/duo-sauge.jpg"
       ],
       "description": "Paire adulte (42) et paire enfant (26) assorties — 499 DH le duo (adulte + enfant).",
@@ -693,8 +805,9 @@
       "nom": "Duo Parent & Enfant — Bleu Poudre",
       "prix": 499,
       "tailles": "Adulte 42 · Enfant 26 (autres pointures sur commande)",
-      "image": "/assets/duo-bleu-poudre.jpg",
+      "image": "/assets/duo-parent-enfant-bleu-poudre-studio.jpg",
       "galerie": [
+        "/assets/duo-parent-enfant-bleu-poudre-studio.jpg",
         "/assets/duo-bleu-poudre.jpg"
       ],
       "description": "Paire adulte (42) et paire enfant (26) assorties — 499 DH le duo (adulte + enfant).",
@@ -707,8 +820,9 @@
       "nom": "Duo Parent & Enfant — Corail",
       "prix": 499,
       "tailles": "Adulte 42 · Enfant 26 (autres pointures sur commande)",
-      "image": "/assets/duo-corail.jpg",
+      "image": "/assets/duo-parent-enfant-corail-studio.jpg",
       "galerie": [
+        "/assets/duo-parent-enfant-corail-studio.jpg",
         "/assets/duo-corail.jpg"
       ],
       "description": "Paire adulte (42) et paire enfant (26) assorties — 499 DH le duo (adulte + enfant).",
@@ -721,8 +835,9 @@
       "nom": "Duo Parent & Enfant — Lavande",
       "prix": 499,
       "tailles": "Adulte 42 · Enfant 26 (autres pointures sur commande)",
-      "image": "/assets/duo-lavande.jpg",
+      "image": "/assets/duo-parent-enfant-lavande-studio.jpg",
       "galerie": [
+        "/assets/duo-parent-enfant-lavande-studio.jpg",
         "/assets/duo-lavande.jpg"
       ],
       "description": "Paire adulte (42) et paire enfant (26) assorties — 499 DH le duo (adulte + enfant).",
@@ -735,8 +850,9 @@
       "nom": "Multicolore — Homme & Enfant",
       "prix": 345,
       "tailles": "EU 30 à 45",
-      "image": "/assets/porte-multicolore-homme.jpg",
+      "image": "/assets/multicolore-homme-enfant-studio.jpg",
       "galerie": [
+        "/assets/multicolore-homme-enfant-studio.jpg",
         "/assets/porte-multicolore-homme.jpg",
         "/assets/porte-multicolore-fille-1.jpg",
         "/assets/porte-multicolore-fille-2.jpg"
