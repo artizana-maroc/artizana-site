@@ -179,6 +179,7 @@ section{padding:3.5rem 0}
 .card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
 .card .ph{aspect-ratio:4/3;overflow:hidden;background:var(--bg-soft)}
 .card .ph img{width:100%;height:100%;object-fit:cover}
+.card.crochet .ph{aspect-ratio:3/5}
 .card .body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
 .card h3{font-size:1.3rem}
 .card .desc{color:var(--muted);font-size:.95rem;flex:1}

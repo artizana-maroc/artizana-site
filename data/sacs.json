@@ -1,7 +1,107 @@
 {
   "sacs": [
     {
+      "nom": "Le Crochet — Blanc Ivoire",
+      "collection": "crochet",
+      "prix_unique": 299,
+      "prix_classique": 299,
+      "prix_mini": 299,
+      "image_classique": "/assets/crochet-blanc-ivoire.jpg",
+      "image_mini": "/assets/crochet-blanc-ivoire.jpg",
+      "description": "Blanc ivoire lumineux, le plus chic de la collection. Sac en crochet fait main, fermoir doré, petite anse chaîne dorée et bandoulière tressée assortie.",
+      "badge": "Nouveau"
+    },
+    {
+      "nom": "Le Crochet — Beige Sable",
+      "collection": "crochet",
+      "prix_unique": 299,
+      "prix_classique": 299,
+      "prix_mini": 299,
+      "image_classique": "/assets/crochet-beige-sable.jpg",
+      "image_mini": "/assets/crochet-beige-sable.jpg",
+      "description": "Beige sable doux, il va avec toutes les tenues. Sac en crochet fait main, fermoir doré, petite anse chaîne dorée et bandoulière tressée assortie.",
+      "badge": "Nouveau"
+    },
+    {
+      "nom": "Le Crochet — Rose Poudré",
+      "collection": "crochet",
+      "prix_unique": 299,
+      "prix_classique": 299,
+      "prix_mini": 299,
+      "image_classique": "/assets/crochet-rose-poudre.jpg",
+      "image_mini": "/assets/crochet-rose-poudre.jpg",
+      "description": "Rose poudré tendre, féminin et délicat. Sac en crochet fait main, fermoir doré, petite anse chaîne dorée et bandoulière tressée assortie.",
+      "badge": "Nouveau"
+    },
+    {
+      "nom": "Le Crochet — Terracotta",
+      "collection": "crochet",
+      "prix_unique": 299,
+      "prix_classique": 299,
+      "prix_mini": 299,
+      "image_classique": "/assets/crochet-terracotta.jpg",
+      "image_mini": "/assets/crochet-terracotta.jpg",
+      "description": "Terracotta chaud, aux couleurs de la terre du Maroc. Sac en crochet fait main, fermoir doré, petite anse chaîne dorée et bandoulière tressée assortie.",
+      "badge": "Nouveau"
+    },
+    {
+      "nom": "Le Crochet — Bleu Ciel",
+      "collection": "crochet",
+      "prix_unique": 299,
+      "prix_classique": 299,
+      "prix_mini": 299,
+      "image_classique": "/assets/crochet-bleu-ciel.jpg",
+      "image_mini": "/assets/crochet-bleu-ciel.jpg",
+      "description": "Bleu ciel frais, comme un matin au bord de la mer. Sac en crochet fait main, fermoir doré, petite anse chaîne dorée et bandoulière tressée assortie.",
+      "badge": "Nouveau"
+    },
+    {
+      "nom": "Le Crochet — Vert Sauge",
+      "collection": "crochet",
+      "prix_unique": 299,
+      "prix_classique": 299,
+      "prix_mini": 299,
+      "image_classique": "/assets/crochet-vert-sauge.jpg",
+      "image_mini": "/assets/crochet-vert-sauge.jpg",
+      "description": "Vert sauge apaisant, naturel et élégant. Sac en crochet fait main, fermoir doré, petite anse chaîne dorée et bandoulière tressée assortie.",
+      "badge": "Nouveau"
+    },
+    {
+      "nom": "Le Crochet — Lavande",
+      "collection": "crochet",
+      "prix_unique": 299,
+      "prix_classique": 299,
+      "prix_mini": 299,
+      "image_classique": "/assets/crochet-lavande.jpg",
+      "image_mini": "/assets/crochet-lavande.jpg",
+      "description": "Lavande douce, la couleur qui fait tourner les têtes. Sac en crochet fait main, fermoir doré, petite anse chaîne dorée et bandoulière tressée assortie.",
+      "badge": "Nouveau"
+    },
+    {
+      "nom": "Le Crochet — Caramel",
+      "collection": "crochet",
+      "prix_unique": 299,
+      "prix_classique": 299,
+      "prix_mini": 299,
+      "image_classique": "/assets/crochet-caramel.jpg",
+      "image_mini": "/assets/crochet-caramel.jpg",
+      "description": "Caramel gourmand, chaud et intemporel. Sac en crochet fait main, fermoir doré, petite anse chaîne dorée et bandoulière tressée assortie.",
+      "badge": "Nouveau"
+    },
+    {
+      "nom": "Le Crochet — Noir",
+      "collection": "crochet",
+      "prix_unique": 299,
+      "prix_classique": 299,
+      "prix_mini": 299,
+      "image_classique": "/assets/crochet-noir.jpg",
+      "image_mini": "/assets/crochet-noir.jpg",
+      "description": "Noir profond et doré, le soir comme le jour. Sac en crochet fait main, fermoir doré, petite anse chaîne dorée et bandoulière tressée assortie.",
+      "badge": "Nouveau"
+    },
+    {
       "nom": "Maroc Royal Chic",
+      "collection": "drapeau",
       "prix_classique": 449,
       "prix_mini": 349,
       "image_classique": "/assets/royal-chic.jpg",
@@ -11,6 +111,7 @@
     },
     {
       "nom": "La Carte du Maroc",
+      "collection": "drapeau",
       "prix_classique": 449,
       "prix_mini": 349,
       "image_classique": "/assets/carte.jpg",
@@ -20,6 +121,7 @@
     },
     {
       "nom": "Le Maroc dans le Cœur",
+      "collection": "drapeau",
       "prix_classique": 449,
       "prix_mini": 349,
       "image_classique": "/assets/coeur.jpg",
@@ -29,6 +131,7 @@
     },
     {
       "nom": "Le Médaillon",
+      "collection": "drapeau",
       "prix_classique": 449,
       "prix_mini": 349,
       "image_classique": "/assets/medaillon.jpg",
@@ -38,6 +141,7 @@
     },
     {
       "nom": "Le Drapeau Royal",
+      "collection": "drapeau",
       "prix_classique": 449,
       "prix_mini": 349,
       "image_classique": "/assets/drapeau-royal.jpg",
@@ -47,6 +151,7 @@
     },
     {
       "nom": "L'Essentiel",
+      "collection": "drapeau",
       "prix_classique": 449,
       "prix_mini": 349,
       "image_classique": "/assets/essentiel.jpg",
@@ -56,6 +161,7 @@
     },
     {
       "nom": "MAGHRIB",
+      "collection": "drapeau",
       "prix_classique": 449,
       "prix_mini": 349,
       "image_classique": "/assets/maghrib.jpg",
@@ -65,6 +171,7 @@
     },
     {
       "nom": "Le Royal — Noir & Or",
+      "collection": "drapeau",
       "prix_classique": 449,
       "prix_mini": 349,
       "image_classique": "/assets/royal-noir-or.jpg",
@@ -74,6 +181,7 @@
     },
     {
       "nom": "Le Zellige Royal — Émeraude & Or",
+      "collection": "drapeau",
       "prix_classique": 449,
       "prix_mini": 349,
       "image_classique": "/assets/zellige-royal.jpg",
