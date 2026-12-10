@@ -145,7 +145,7 @@
     <div class="section-head">
       <span class="kicker">Assortis</span>
       <h2>Duo, Couple & Famille</h2>
-      <p>Les SAHARA assorties : parent et enfant, lui et elle, ou toute la famille. 299 DH la paire, pointures EU 30 à 45. Packs : 2 paires 499 DH, 3 paires 749 DH.</p>
+      <p>Les SAHARA assorties : parent et enfant, lui et elle, ou toute la famille. Duo Parent & Enfant : 499 DH le duo (adulte + enfant). Autres modèles : 299 DH la paire, pointures EU 30 à 45. Packs : 2 paires 499 DH, 3 paires 749 DH.</p>
     </div>
     <div class="product-grid" data-grid="duo-famille"></div>
   </div>
@@ -295,7 +295,7 @@ function sandaleCard(p){
   body.appendChild(el('h3', null, p.nom));
   body.appendChild(el('p', 'desc', p.description));
   var pl = el('div', 'price-line');
-  pl.appendChild(document.createTextNode('La paire '));
+  pl.appendChild(document.createTextNode(p.nom.indexOf('Parent & Enfant') > -1 ? 'Le duo ' : 'La paire '));
   pl.appendChild(el('b', null, p.prix + ' DH'));
   pl.appendChild(document.createTextNode(' · ' + p.tailles));
   body.appendChild(pl);
