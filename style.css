@@ -168,7 +168,7 @@ section{padding:3.5rem 0}
 
 /* ---------- Product grid ---------- */
 .product-grid{
-  display:grid;gap:1.6rem;
+  display:grid;gap:1.6rem;align-items:start;
   grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));
 }
 .card{
