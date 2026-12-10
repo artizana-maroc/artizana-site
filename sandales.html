@@ -269,7 +269,7 @@ function waLink(p){
   return 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(msg);
 }
 function sandaleCard(p){
-  var art = el('article', p.section === 'couleurs' ? 'card femme' : 'card');
+  var art = el('article', (p.section === 'couleurs' || (p.image && p.image.indexOf('-studio') > -1)) ? 'card femme' : 'card');
   var ph = el('div', 'ph');
   var img = el('img');
   img.src = p.image;
