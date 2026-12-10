@@ -51,12 +51,20 @@ collections:
                 label: "Section"
                 widget: "select"
                 options:
-                  - { label: "Les couleurs (photos réelles)", value: "couleurs" }
+                  - { label: "SAHARA Femme — les couleurs (photos réelles, en haut)", value: "couleurs" }
                   - { label: "SAHARA Homme — modèle fermé tressé", value: "homme" }
                   - { label: "SAHARA Homme — modèle classique porté", value: "portees-homme" }
                   - { label: "SAHARA Femme — couleurs portées", value: "portees-femme" }
                   - { label: "Duo, Couple & Famille", value: "duo-famille" }
                   - { label: "Designs tissés", value: "designs" }
+              - name: "groupe"
+                label: "Groupe (section Femme seulement)"
+                widget: "select"
+                required: false
+                options:
+                  - { label: "Couleurs unies", value: "unies" }
+                  - { label: "Multicolores", value: "multicolores" }
+                  - { label: "Modèles spéciaux", value: "speciaux" }
               - { name: "nom", label: "Nom", widget: "string" }
               - { name: "prix", label: "Prix (DH)", widget: "number", value_type: "int" }
               - { name: "tailles", label: "Pointures", widget: "string" }

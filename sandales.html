@@ -77,11 +77,33 @@
 <section id="couleurs" style="padding-top:0">
   <div class="container">
     <div class="section-head">
-      <span class="kicker">Photos réelles</span>
-      <h2>La SAHARA — les couleurs</h2>
-      <p>La vraie SAHARA, photographiée portée : chaque couleur est présentée avec toutes ses photos dans une seule carte. 299 DH la paire, pointures EU 30 à 45. Packs : 2 paires 499 DH, 3 paires 749 DH.</p>
+      <span class="kicker">Femme · Photos réelles</span>
+      <h2>SAHARA Femme — les couleurs</h2>
+      <p>La vraie SAHARA femme, photographiée portée, présentée en studio : 14 couleurs, chaque carte avec toutes ses photos. 299 DH la paire, pointures EU 30 à 45. Packs : 2 paires 499 DH, 3 paires 749 DH.</p>
+      <nav class="chips" aria-label="Groupes de couleurs femme">
+        <a href="#femme-unies">Couleurs unies · 8</a>
+        <a href="#femme-multicolores">Multicolores · 4</a>
+        <a href="#femme-speciaux">Modèles spéciaux · 2</a>
+      </nav>
     </div>
-    <div class="product-grid" data-grid="couleurs"></div>
+
+    <div class="sub-head" id="femme-unies">
+      <h3>Couleurs unies</h3>
+      <p>Une couleur, un caractère — du bleu ciel au jaune moutarde.</p>
+    </div>
+    <div class="product-grid" data-grid="couleurs-unies"></div>
+
+    <div class="sub-head" id="femme-multicolores">
+      <h3>Multicolores</h3>
+      <p>Le modèle signature : panneau coloré et nœuds multicolores tressés main.</p>
+    </div>
+    <div class="product-grid" data-grid="couleurs-multicolores"></div>
+
+    <div class="sub-head" id="femme-speciaux">
+      <h3>Modèles spéciaux</h3>
+      <p>Deux créations à part : le cuir noir entrelacé et La Lacée.</p>
+    </div>
+    <div class="product-grid" data-grid="couleurs-speciaux"></div>
   </div>
 </section>
 
@@ -201,7 +223,7 @@
 var WA_NUMBER = '212708960628';
 var SECTION_ORDER = ['couleurs', 'homme', 'portees-homme', 'portees-femme', 'duo-famille', 'designs'];
 var SECTION_LABELS = {
-  'couleurs': 'La SAHARA — les couleurs (photos réelles)',
+  'couleurs': 'SAHARA Femme — les couleurs (photos réelles)',
   'homme': 'SAHARA Homme — le modèle fermé tressé',
   'portees-homme': 'SAHARA Homme — le modèle classique porté',
   'portees-femme': 'SAHARA Femme — les couleurs portées',
@@ -247,7 +269,7 @@ function waLink(p){
   return 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(msg);
 }
 function sandaleCard(p){
-  var art = el('article', 'card');
+  var art = el('article', p.section === 'couleurs' ? 'card femme' : 'card');
   var ph = el('div', 'ph');
   var img = el('img');
   img.src = p.image;
@@ -262,12 +284,14 @@ function sandaleCard(p){
       t.src = src;
       t.alt = p.nom + ' — photo ' + (i + 1);
       t.loading = 'lazy';
-      t.addEventListener('click', function(){ img.src = src; });
+      t.addEventListener('click', function(){ img.src = src; th.querySelectorAll('img').forEach(function(o){ o.classList.remove('on'); }); t.classList.add('on'); });
+      if (i === 0) t.classList.add('on');
       th.appendChild(t);
     });
     art.appendChild(th);
   }
   var body = el('div', 'body');
+  if (p.section === 'couleurs') body.appendChild(el('span', 'badge', 'Photo réelle'));
   body.appendChild(el('h3', null, p.nom));
   body.appendChild(el('p', 'desc', p.description));
   var pl = el('div', 'price-line');
@@ -299,7 +323,8 @@ fetch('data/sandales.json')
     var grids = {};
     document.querySelectorAll('[data-grid]').forEach(function(g){ grids[g.getAttribute('data-grid')] = g; });
     produits.forEach(function(p){
-      var g = grids[p.section];
+      var key = (p.section === 'couleurs' && p.groupe) ? p.section + '-' + p.groupe : p.section;
+      var g = grids[key] || grids[p.section];
       if (g) g.appendChild(sandaleCard(p));
     });
     var sel = document.getElementById('sModel');
