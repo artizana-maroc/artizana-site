@@ -4,8 +4,8 @@
       "nom": "Maroc Royal Chic",
       "prix_classique": 449,
       "prix_mini": 349,
-      "image_classique": "assets/royal-chic.jpg",
-      "image_mini": "assets/royal-chic-mini.jpg",
+      "image_classique": "/assets/royal-chic.jpg",
+      "image_mini": "/assets/royal-chic-mini.jpg",
       "description": "Panneau bordeaux profond, étoile verte cerclée d'or, coins en zellige doré et anses dorées. Le chic royal, en raphia naturel.",
       "badge": ""
     },
@@ -13,8 +13,8 @@
       "nom": "La Carte du Maroc",
       "prix_classique": 449,
       "prix_mini": 349,
-      "image_classique": "assets/carte.jpg",
-      "image_mini": "assets/carte-mini.jpg",
+      "image_classique": "/assets/carte.jpg",
+      "image_mini": "/assets/carte-mini.jpg",
       "description": "La carte du Royaume remplie du rouge du drapeau, contour doré, étoile verte posée au cœur du pays. Un seul sac, tout un pays.",
       "badge": "Le Signature"
     },
@@ -22,8 +22,8 @@
       "nom": "Le Maroc dans le Cœur",
       "prix_classique": 449,
       "prix_mini": 349,
-      "image_classique": "assets/coeur.jpg",
-      "image_mini": "assets/coeur-mini.jpg",
+      "image_classique": "/assets/coeur.jpg",
+      "image_mini": "/assets/coeur-mini.jpg",
       "description": "Un grand cœur rouge rempli comme le drapeau, l'étoile verte en son centre, entouré de rayons dorés. Pour celles qui portent leur pays dans le cœur.",
       "badge": ""
     },
@@ -31,8 +31,8 @@
       "nom": "Le Médaillon",
       "prix_classique": 449,
       "prix_mini": 349,
-      "image_classique": "assets/medaillon.jpg",
-      "image_mini": "assets/medaillon-mini.jpg",
+      "image_classique": "/assets/medaillon.jpg",
+      "image_mini": "/assets/medaillon-mini.jpg",
       "description": "Un médaillon rouge façon emblème de luxe, double anneau doré, grande étoile verte au centre et pointes de zellige dorées tout autour.",
       "badge": ""
     },
@@ -40,8 +40,8 @@
       "nom": "Le Drapeau Royal",
       "prix_classique": 449,
       "prix_mini": 349,
-      "image_classique": "assets/drapeau-royal.jpg",
-      "image_mini": "assets/drapeau-royal-mini.jpg",
+      "image_classique": "/assets/drapeau-royal.jpg",
+      "image_mini": "/assets/drapeau-royal-mini.jpg",
       "description": "Le petit drapeau marocain qui flotte sur son mât doré, dans un fin cadre ovale, surmonté d'une couronne dorée. Fier et délicat.",
       "badge": ""
     },
@@ -49,8 +49,8 @@
       "nom": "L'Essentiel",
       "prix_classique": 449,
       "prix_mini": 349,
-      "image_classique": "assets/essentiel.jpg",
-      "image_mini": "assets/essentiel-mini.jpg",
+      "image_classique": "/assets/essentiel.jpg",
+      "image_mini": "/assets/essentiel-mini.jpg",
       "description": "Une seule grande étoile verte au centre, un fin cercle doré autour, rien d'autre. Simple, mais chargé de sens.",
       "badge": ""
     },
@@ -58,8 +58,8 @@
       "nom": "MAGHRIB",
       "prix_classique": 449,
       "prix_mini": 349,
-      "image_classique": "assets/maghrib.jpg",
-      "image_mini": "assets/maghrib-mini.jpg",
+      "image_classique": "/assets/maghrib.jpg",
+      "image_mini": "/assets/maghrib-mini.jpg",
       "description": "Le mot MAGHRIB en grandes lettres dorées, encadré de deux fines lignes rouges, une petite étoile verte au-dessus. Une déclaration, tout simplement.",
       "badge": ""
     },
@@ -67,8 +67,8 @@
       "nom": "Le Royal — Noir & Or",
       "prix_classique": 449,
       "prix_mini": 349,
-      "image_classique": "assets/royal-noir-or.jpg",
-      "image_mini": "assets/royal-noir-or-mini.jpg",
+      "image_classique": "/assets/royal-noir-or.jpg",
+      "image_mini": "/assets/royal-noir-or-mini.jpg",
       "description": "Panneau noir profond, grande étoile dorée, petite étoile émeraude en son centre et couronne dorée. Le soir, les grandes occasions. (Le Mini se porte sans couronne.)",
       "badge": ""
     },
@@ -76,8 +76,8 @@
       "nom": "Le Zellige Royal — Émeraude & Or",
       "prix_classique": 449,
       "prix_mini": 349,
-      "image_classique": "assets/zellige-royal.jpg",
-      "image_mini": "assets/zellige-royal-mini.jpg",
+      "image_classique": "/assets/zellige-royal.jpg",
+      "image_mini": "/assets/zellige-royal-mini.jpg",
       "description": "Panneau émeraude, grande étoile de zellige dorée à huit branches, petite étoile rouge du drapeau en son centre. L'art du zellige, à porter.",
       "badge": ""
     }

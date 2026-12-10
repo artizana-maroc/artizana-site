@@ -5,9 +5,9 @@
       "nom": "SAHARA — Noir Cuir",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/sahara-noir-cuir-1.jpg",
+      "image": "/assets/sahara-noir-cuir-1.jpg",
       "galerie": [
-        "assets/sahara-noir-cuir-1.jpg"
+        "/assets/sahara-noir-cuir-1.jpg"
       ],
       "description": "Cuir noir véritable, larges lanières entrelacées façon gladiateur et boucle dorée — un autre caractère, toujours fait main.",
       "bouton": "Commander cette couleur",
@@ -18,11 +18,11 @@
       "nom": "SAHARA — Bleu Ciel",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/sahara-bleu-ciel-1.jpg",
+      "image": "/assets/sahara-bleu-ciel-1.jpg",
       "galerie": [
-        "assets/sahara-bleu-ciel-1.jpg",
-        "assets/sahara-bleu-ciel-2.jpg",
-        "assets/sahara-bleu-ciel-3.jpg"
+        "/assets/sahara-bleu-ciel-1.jpg",
+        "/assets/sahara-bleu-ciel-2.jpg",
+        "/assets/sahara-bleu-ciel-3.jpg"
       ],
       "description": "Daim bleu ciel clair, tressage assorti et lacets écrus — la SAHARA classique en photo réelle, portée.",
       "bouton": "Commander cette couleur",
@@ -33,9 +33,9 @@
       "nom": "SAHARA — Bleu Nuit",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/sahara-bleu-nuit-1.jpg",
+      "image": "/assets/sahara-bleu-nuit-1.jpg",
       "galerie": [
-        "assets/sahara-bleu-nuit-1.jpg"
+        "/assets/sahara-bleu-nuit-1.jpg"
       ],
       "description": "Daim bleu nuit profond, tressage assorti ton sur ton, semelle intérieure siglée SAHARA. Sobre et élégante.",
       "bouton": "Commander cette couleur",
@@ -46,12 +46,12 @@
       "nom": "SAHARA — Bleu Royal",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/sahara-bleu-royal-1.jpg",
+      "image": "/assets/sahara-bleu-royal-1.jpg",
       "galerie": [
-        "assets/sahara-bleu-royal-1.jpg",
-        "assets/sahara-bleu-royal-2.jpg",
-        "assets/sahara-bleu-royal-3.jpg",
-        "assets/sahara-bleu-royal-4.jpg"
+        "/assets/sahara-bleu-royal-1.jpg",
+        "/assets/sahara-bleu-royal-2.jpg",
+        "/assets/sahara-bleu-royal-3.jpg",
+        "/assets/sahara-bleu-royal-4.jpg"
       ],
       "description": "Daim bleu royal éclatant, tressage assorti, semelle intérieure siglée SAHARA. La couleur qui ne passe pas inaperçue. Aussi pour enfant : modèle porté ici par un enfant — pointures enfant dès le 26 sur commande.",
       "bouton": "Commander cette couleur",
@@ -62,13 +62,13 @@
       "nom": "SAHARA — Jaune Moutarde",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/sahara-jaune-moutarde-1.jpg",
+      "image": "/assets/sahara-jaune-moutarde-1.jpg",
       "galerie": [
-        "assets/sahara-jaune-moutarde-1.jpg",
-        "assets/sahara-jaune-moutarde-2.jpg",
-        "assets/sahara-jaune-moutarde-3.jpg",
-        "assets/sahara-jaune-moutarde-4.jpg",
-        "assets/sahara-jaune-moutarde-5.jpg"
+        "/assets/sahara-jaune-moutarde-1.jpg",
+        "/assets/sahara-jaune-moutarde-2.jpg",
+        "/assets/sahara-jaune-moutarde-3.jpg",
+        "/assets/sahara-jaune-moutarde-4.jpg",
+        "/assets/sahara-jaune-moutarde-5.jpg"
       ],
       "description": "Daim jaune moutarde, lacets écrus, semelle intérieure siglée SAHARA — le soleil du Maroc à tes pieds, pour femme et pour homme.",
       "bouton": "Commander cette couleur",
@@ -79,10 +79,10 @@
       "nom": "SAHARA — Orange Moutarde",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/sahara-orange-moutarde-1.jpg",
+      "image": "/assets/sahara-orange-moutarde-1.jpg",
       "galerie": [
-        "assets/sahara-orange-moutarde-1.jpg",
-        "assets/sahara-orange-moutarde-2.jpg"
+        "/assets/sahara-orange-moutarde-1.jpg",
+        "/assets/sahara-orange-moutarde-2.jpg"
       ],
       "description": "Daim orange moutarde, semelle intérieure siglée SAHARA — la SAHARA classique en photo réelle, portée ici par un homme.",
       "bouton": "Commander cette couleur",
@@ -93,9 +93,9 @@
       "nom": "SAHARA — Bordeaux",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/sahara-bordeaux-1.jpg",
+      "image": "/assets/sahara-bordeaux-1.jpg",
       "galerie": [
-        "assets/sahara-bordeaux-1.jpg"
+        "/assets/sahara-bordeaux-1.jpg"
       ],
       "description": "Daim bordeaux profond, lacets écrus et semelle intérieure siglée SAHARA — la SAHARA classique en photo réelle, portée.",
       "bouton": "Commander cette couleur",
@@ -106,10 +106,10 @@
       "nom": "SAHARA — Fuchsia",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/sahara-fuchsia-1.jpg",
+      "image": "/assets/sahara-fuchsia-1.jpg",
       "galerie": [
-        "assets/sahara-fuchsia-1.jpg",
-        "assets/sahara-fuchsia-2.jpg"
+        "/assets/sahara-fuchsia-1.jpg",
+        "/assets/sahara-fuchsia-2.jpg"
       ],
       "description": "Daim fuchsia éclatant, tressage assorti et lacets foncés en cordon tissé — la SAHARA classique en photo réelle, portée de face et de côté.",
       "bouton": "Commander cette couleur",
@@ -120,10 +120,10 @@
       "nom": "SAHARA — Violet",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/sahara-violet-1.jpg",
+      "image": "/assets/sahara-violet-1.jpg",
       "galerie": [
-        "assets/sahara-violet-1.jpg",
-        "assets/sahara-violet-2.jpg"
+        "/assets/sahara-violet-1.jpg",
+        "/assets/sahara-violet-2.jpg"
       ],
       "description": "Daim violet profond, tressage assorti et lacets foncés — la SAHARA classique en photo réelle, portée.",
       "bouton": "Commander cette couleur",
@@ -134,13 +134,13 @@
       "nom": "SAHARA — Bleu Multicolore",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/sahara-bleu-multicolore-1.jpg",
+      "image": "/assets/sahara-bleu-multicolore-1.jpg",
       "galerie": [
-        "assets/sahara-bleu-multicolore-1.jpg",
-        "assets/sahara-bleu-multicolore-2.jpg",
-        "assets/sahara-bleu-multicolore-3.jpg",
-        "assets/sahara-bleu-multicolore-4.jpg",
-        "assets/sahara-bleu-multicolore-5.jpg"
+        "/assets/sahara-bleu-multicolore-1.jpg",
+        "/assets/sahara-bleu-multicolore-2.jpg",
+        "/assets/sahara-bleu-multicolore-3.jpg",
+        "/assets/sahara-bleu-multicolore-4.jpg",
+        "/assets/sahara-bleu-multicolore-5.jpg"
       ],
       "description": "La SAHARA originale en photo réelle : daim bleu vif, tresses multicolores rose, jaune, noir et gris, portée sur tapis berbère.",
       "bouton": "Commander cette couleur",
@@ -151,11 +151,11 @@
       "nom": "SAHARA — Jaune Multicolore",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/sahara-jaune-multicolore-1.jpg",
+      "image": "/assets/sahara-jaune-multicolore-1.jpg",
       "galerie": [
-        "assets/sahara-jaune-multicolore-1.jpg",
-        "assets/sahara-jaune-multicolore-2.jpg",
-        "assets/sahara-jaune-multicolore-3.jpg"
+        "/assets/sahara-jaune-multicolore-1.jpg",
+        "/assets/sahara-jaune-multicolore-2.jpg",
+        "/assets/sahara-jaune-multicolore-3.jpg"
       ],
       "description": "Daim jaune soleil et tresses multicolores rose, bleu et turquoise — la SAHARA classique en photo réelle, portée.",
       "bouton": "Commander cette couleur",
@@ -166,11 +166,11 @@
       "nom": "SAHARA — Rouge Multicolore",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/sahara-rouge-multicolore-1.jpg",
+      "image": "/assets/sahara-rouge-multicolore-1.jpg",
       "galerie": [
-        "assets/sahara-rouge-multicolore-1.jpg",
-        "assets/sahara-rouge-multicolore-2.jpg",
-        "assets/sahara-rouge-multicolore-3.jpg"
+        "/assets/sahara-rouge-multicolore-1.jpg",
+        "/assets/sahara-rouge-multicolore-2.jpg",
+        "/assets/sahara-rouge-multicolore-3.jpg"
       ],
       "description": "Daim rouge vif et tresses multicolores — la SAHARA classique en photo réelle, portée.",
       "bouton": "Commander cette couleur",
@@ -181,12 +181,12 @@
       "nom": "SAHARA — Rose Multicolore",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/sahara-rose-multicolore-1.jpg",
+      "image": "/assets/sahara-rose-multicolore-1.jpg",
       "galerie": [
-        "assets/sahara-rose-multicolore-1.jpg",
-        "assets/sahara-rose-multicolore-2.jpg",
-        "assets/sahara-rose-multicolore-3.jpg",
-        "assets/sahara-rose-multicolore-4.jpg"
+        "/assets/sahara-rose-multicolore-1.jpg",
+        "/assets/sahara-rose-multicolore-2.jpg",
+        "/assets/sahara-rose-multicolore-3.jpg",
+        "/assets/sahara-rose-multicolore-4.jpg"
       ],
       "description": "Daim rose fuchsia, lacets beiges et tresses multicolores — la version la plus joyeuse de la SAHARA.",
       "bouton": "Commander cette couleur",
@@ -197,10 +197,10 @@
       "nom": "La Lacée — Multicolore",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/la-lacee-multicolore-1.jpg",
+      "image": "/assets/la-lacee-multicolore-1.jpg",
       "galerie": [
-        "assets/la-lacee-multicolore-1.jpg",
-        "assets/la-lacee-multicolore-2.jpg"
+        "/assets/la-lacee-multicolore-1.jpg",
+        "/assets/la-lacee-multicolore-2.jpg"
       ],
       "description": "Nouveau modèle : la sandale lacée façon gladiateur — pattes de daim colorées (camel, bleu, rouge, noir) à œillets dorés et longs lacets en cordon tissé qui se nouent autour de la cheville. Faite main au Maroc.",
       "bouton": "Commander ce modèle",
@@ -211,9 +211,9 @@
       "nom": "SAHARA Homme — Camel",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/sahara-homme-camel.jpg",
+      "image": "/assets/sahara-homme-camel.jpg",
       "galerie": [
-        "assets/sahara-homme-camel.jpg"
+        "/assets/sahara-homme-camel.jpg"
       ],
       "description": "Daim camel chaud, tressage assorti et lacets en cordon beige — la couleur du désert.",
       "bouton": "Commander ce modèle",
@@ -224,9 +224,9 @@
       "nom": "SAHARA Homme — Chocolat",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/sahara-homme-chocolat.jpg",
+      "image": "/assets/sahara-homme-chocolat.jpg",
       "galerie": [
-        "assets/sahara-homme-chocolat.jpg"
+        "/assets/sahara-homme-chocolat.jpg"
       ],
       "description": "Daim chocolat profond, tressage foncé et lacets en cordon beige — riche et intemporel.",
       "bouton": "Commander ce modèle",
@@ -237,11 +237,11 @@
       "nom": "SAHARA Homme — Noir",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/sahara-homme-noir.jpg",
+      "image": "/assets/sahara-homme-noir.jpg",
       "galerie": [
-        "assets/sahara-homme-noir.jpg",
-        "assets/sahara-homme-noir-2.jpg",
-        "assets/sahara-homme-noir-studio.jpg"
+        "/assets/sahara-homme-noir.jpg",
+        "/assets/sahara-homme-noir-2.jpg",
+        "/assets/sahara-homme-noir-studio.jpg"
       ],
       "description": "Daim noir, tressage noir et lacets en cordon beige — le modèle fermé des hommes, élégant et robuste. Aussi porté avec chaussettes assorties (photo 2).",
       "bouton": "Commander ce modèle",
@@ -252,11 +252,11 @@
       "nom": "SAHARA Homme — Gris",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/sahara-homme-gris.jpg",
+      "image": "/assets/sahara-homme-gris.jpg",
       "galerie": [
-        "assets/sahara-homme-gris.jpg",
-        "assets/sahara-homme-gris-2.jpg",
-        "assets/sahara-homme-gris-studio.jpg"
+        "/assets/sahara-homme-gris.jpg",
+        "/assets/sahara-homme-gris-2.jpg",
+        "/assets/sahara-homme-gris-studio.jpg"
       ],
       "description": "Daim gris anthracite, tressage noir et lacets en cordon beige — discret, il va avec tout.",
       "bouton": "Commander ce modèle",
@@ -267,9 +267,9 @@
       "nom": "SAHARA Homme — Bleu Roi",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/sahara-homme-bleu-roi.jpg",
+      "image": "/assets/sahara-homme-bleu-roi.jpg",
       "galerie": [
-        "assets/sahara-homme-bleu-roi.jpg"
+        "/assets/sahara-homme-bleu-roi.jpg"
       ],
       "description": "Daim bleu royal éclatant, tressage assorti et lacets en cordon beige — la couleur signature du modèle fermé.",
       "bouton": "Commander ce modèle",
@@ -280,9 +280,9 @@
       "nom": "SAHARA Homme — Turquoise",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/sahara-homme-turquoise.jpg",
+      "image": "/assets/sahara-homme-turquoise.jpg",
       "galerie": [
-        "assets/sahara-homme-turquoise.jpg"
+        "/assets/sahara-homme-turquoise.jpg"
       ],
       "description": "Daim turquoise profond, tressage assorti et lacets en cordon beige — frais comme l’eau des oasis.",
       "bouton": "Commander ce modèle",
@@ -293,9 +293,9 @@
       "nom": "SAHARA Homme — Turquoise Clair",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/sahara-homme-turquoise-clair.jpg",
+      "image": "/assets/sahara-homme-turquoise-clair.jpg",
       "galerie": [
-        "assets/sahara-homme-turquoise-clair.jpg"
+        "/assets/sahara-homme-turquoise-clair.jpg"
       ],
       "description": "Daim turquoise clair, tressage assorti et lacets en cordon beige — la version lumineuse du modèle fermé.",
       "bouton": "Commander ce modèle",
@@ -306,10 +306,10 @@
       "nom": "SAHARA Homme Classique — Beige Sable",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/porte-homme-beige.jpg",
+      "image": "/assets/porte-homme-beige.jpg",
       "galerie": [
-        "assets/porte-homme-beige.jpg",
-        "assets/porte-homme-beige-studio.jpg"
+        "/assets/porte-homme-beige.jpg",
+        "/assets/porte-homme-beige-studio.jpg"
       ],
       "description": "Daim beige sable, tressage assorti et lacets en cordon beige — la neutre qui va avec tout.",
       "bouton": "Commander ce modèle",
@@ -320,10 +320,10 @@
       "nom": "SAHARA Homme Classique — Camel",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/porte-homme-camel-1.jpg",
+      "image": "/assets/porte-homme-camel-1.jpg",
       "galerie": [
-        "assets/porte-homme-camel-1.jpg",
-        "assets/porte-homme-camel-2.jpg"
+        "/assets/porte-homme-camel-1.jpg",
+        "/assets/porte-homme-camel-2.jpg"
       ],
       "description": "Daim camel, symbole amazigh sur la languette, lacets en cordon beige — de face et vue de dessus.",
       "bouton": "Commander ce modèle",
@@ -334,10 +334,10 @@
       "nom": "SAHARA Homme Classique — Marron",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/porte-homme-marron-1.jpg",
+      "image": "/assets/porte-homme-marron-1.jpg",
       "galerie": [
-        "assets/porte-homme-marron-1.jpg",
-        "assets/porte-homme-marron-2.jpg"
+        "/assets/porte-homme-marron-1.jpg",
+        "/assets/porte-homme-marron-2.jpg"
       ],
       "description": "Daim marron chaud, lacets écrus — portée pieds nus ou avec chaussettes fines.",
       "bouton": "Commander ce modèle",
@@ -348,11 +348,11 @@
       "nom": "SAHARA Homme Classique — Noir",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/porte-homme-noir-1.jpg",
+      "image": "/assets/porte-homme-noir-1.jpg",
       "galerie": [
-        "assets/porte-homme-noir-1.jpg",
-        "assets/porte-homme-noir-2.jpg",
-        "assets/porte-homme-noir-3.jpg"
+        "/assets/porte-homme-noir-1.jpg",
+        "/assets/porte-homme-noir-2.jpg",
+        "/assets/porte-homme-noir-3.jpg"
       ],
       "description": "Daim noir, symbole amazigh sur la languette — portée pieds nus, de côté, ou avec chaussettes crème.",
       "bouton": "Commander ce modèle",
@@ -363,9 +363,9 @@
       "nom": "SAHARA Homme Classique — Bleu Majorelle",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/porte-homme-bleu-majorelle.jpg",
+      "image": "/assets/porte-homme-bleu-majorelle.jpg",
       "galerie": [
-        "assets/porte-homme-bleu-majorelle.jpg"
+        "/assets/porte-homme-bleu-majorelle.jpg"
       ],
       "description": "Daim bleu Majorelle profond, siglé SAHARA, lacets noirs en cordon tissé.",
       "bouton": "Commander ce modèle",
@@ -376,9 +376,9 @@
       "nom": "SAHARA Homme Classique — Bleu Roi",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/porte-homme-bleu-roi.jpg",
+      "image": "/assets/porte-homme-bleu-roi.jpg",
       "galerie": [
-        "assets/porte-homme-bleu-roi.jpg"
+        "/assets/porte-homme-bleu-roi.jpg"
       ],
       "description": "Daim bleu roi vif, ici porté avec les chaussettes assorties — le look complet, du pied à la cheville.",
       "bouton": "Commander ce modèle",
@@ -389,11 +389,11 @@
       "nom": "SAHARA Homme Classique — Jaune Sahara",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/porte-homme-jaune-1.jpg",
+      "image": "/assets/porte-homme-jaune-1.jpg",
       "galerie": [
-        "assets/porte-homme-jaune-1.jpg",
-        "assets/porte-homme-jaune-2.jpg",
-        "assets/porte-homme-jaune-3.jpg"
+        "/assets/porte-homme-jaune-1.jpg",
+        "/assets/porte-homme-jaune-2.jpg",
+        "/assets/porte-homme-jaune-3.jpg"
       ],
       "description": "Daim jaune soleil siglé SAHARA — portée pieds nus ou avec chaussettes assorties, dans le sable du désert.",
       "bouton": "Commander ce modèle",
@@ -404,9 +404,9 @@
       "nom": "SAHARA Homme Classique — Rouge",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/porte-homme-rouge.jpg",
+      "image": "/assets/porte-homme-rouge.jpg",
       "galerie": [
-        "assets/porte-homme-rouge.jpg"
+        "/assets/porte-homme-rouge.jpg"
       ],
       "description": "Daim rouge vif, lacets écrus — la plus audacieuse des classiques.",
       "bouton": "Commander ce modèle",
@@ -417,9 +417,9 @@
       "nom": "SAHARA Femme — Sauge",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/porte-femme-sauge.jpg",
+      "image": "/assets/porte-femme-sauge.jpg",
       "galerie": [
-        "assets/porte-femme-sauge.jpg"
+        "/assets/porte-femme-sauge.jpg"
       ],
       "description": "Daim vert sauge, lanières crème — la nature à tes pieds.",
       "bouton": "Commander ce modèle",
@@ -430,9 +430,9 @@
       "nom": "SAHARA Femme — Noir & Or",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/porte-femme-noir-or.jpg",
+      "image": "/assets/porte-femme-noir-or.jpg",
       "galerie": [
-        "assets/porte-femme-noir-or.jpg"
+        "/assets/porte-femme-noir-or.jpg"
       ],
       "description": "Daim noir et lanières tissées dorées — la plus couture des SAHARA femme.",
       "bouton": "Commander ce modèle",
@@ -443,9 +443,9 @@
       "nom": "SAHARA Femme — Bleu Poudre",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/porte-femme-bleu-poudre.jpg",
+      "image": "/assets/porte-femme-bleu-poudre.jpg",
       "galerie": [
-        "assets/porte-femme-bleu-poudre.jpg"
+        "/assets/porte-femme-bleu-poudre.jpg"
       ],
       "description": "Daim bleu poudre, lanières crème et grises — douce et fraîche.",
       "bouton": "Commander ce modèle",
@@ -456,9 +456,9 @@
       "nom": "SAHARA Femme — Corail",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/porte-femme-corail.jpg",
+      "image": "/assets/porte-femme-corail.jpg",
       "galerie": [
-        "assets/porte-femme-corail.jpg"
+        "/assets/porte-femme-corail.jpg"
       ],
       "description": "Daim corail, lanières crème et beige — le soleil sur la peau.",
       "bouton": "Commander ce modèle",
@@ -469,9 +469,9 @@
       "nom": "SAHARA Femme — Lavande",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/porte-femme-lavande.jpg",
+      "image": "/assets/porte-femme-lavande.jpg",
       "galerie": [
-        "assets/porte-femme-lavande.jpg"
+        "/assets/porte-femme-lavande.jpg"
       ],
       "description": "Daim lavande, lanières crème et taupe — tendre et originale.",
       "bouton": "Commander ce modèle",
@@ -482,9 +482,9 @@
       "nom": "Duo Noir & Blanc — Parent & Enfant",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/porte-duo-noir-blanc.jpg",
+      "image": "/assets/porte-duo-noir-blanc.jpg",
       "galerie": [
-        "assets/porte-duo-noir-blanc.jpg"
+        "/assets/porte-duo-noir-blanc.jpg"
       ],
       "description": "Le même modèle noir & blanc pour l’adulte et l’enfant — le duo qui fait fondre.",
       "bouton": "Commander ce duo",
@@ -495,10 +495,10 @@
       "nom": "Duo Couple — Lui & Elle",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/porte-couple-1.jpg",
+      "image": "/assets/porte-couple-1.jpg",
       "galerie": [
-        "assets/porte-couple-1.jpg",
-        "assets/porte-couple-2.jpg"
+        "/assets/porte-couple-1.jpg",
+        "/assets/porte-couple-2.jpg"
       ],
       "description": "Lui en modèle fermé noir, elle en La Douce rose poudré — assortis sans être identiques.",
       "bouton": "Commander ce duo",
@@ -509,9 +509,9 @@
       "nom": "Trio Famille",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/porte-famille-trois.jpg",
+      "image": "/assets/porte-famille-trois.jpg",
       "galerie": [
-        "assets/porte-famille-trois.jpg"
+        "/assets/porte-famille-trois.jpg"
       ],
       "description": "Papa, maman et enfant en SAHARA : le noir fermé, la multicolore et la rose poudré, réunis sur une photo.",
       "bouton": "Commander ce modèle",
@@ -522,9 +522,9 @@
       "nom": "Duo Parent & Enfant — Sauge",
       "prix": 299,
       "tailles": "Adulte 42 · Enfant 26 (autres pointures sur commande)",
-      "image": "assets/duo-sauge.jpg",
+      "image": "/assets/duo-sauge.jpg",
       "galerie": [
-        "assets/duo-sauge.jpg"
+        "/assets/duo-sauge.jpg"
       ],
       "description": "Paire adulte (42) et paire enfant (26) assorties — 299 DH la paire.",
       "bouton": "Commander ce duo",
@@ -535,9 +535,9 @@
       "nom": "Duo Parent & Enfant — Bleu Poudre",
       "prix": 299,
       "tailles": "Adulte 42 · Enfant 26 (autres pointures sur commande)",
-      "image": "assets/duo-bleu-poudre.jpg",
+      "image": "/assets/duo-bleu-poudre.jpg",
       "galerie": [
-        "assets/duo-bleu-poudre.jpg"
+        "/assets/duo-bleu-poudre.jpg"
       ],
       "description": "Paire adulte (42) et paire enfant (26) assorties — 299 DH la paire.",
       "bouton": "Commander ce duo",
@@ -548,9 +548,9 @@
       "nom": "SAHARA Enfant — Bleu Royal",
       "prix": 299,
       "tailles": "Enfant (petites pointures)",
-      "image": "assets/sahara-enfant-bleu-royal-1.jpg",
+      "image": "/assets/sahara-enfant-bleu-royal-1.jpg",
       "galerie": [
-        "assets/sahara-enfant-bleu-royal-1.jpg"
+        "/assets/sahara-enfant-bleu-royal-1.jpg"
       ],
       "description": "Le modèle enfant de la SAHARA : daim bleu royal, large bride avec boucle d’orteil, lacets en cordon noir et semelle intérieure siglée SAHARA — photographiée à plat, neuve. 299 DH la paire.",
       "bouton": "Commander ce modèle",
@@ -561,9 +561,9 @@
       "nom": "Duo Parent & Enfant — Corail",
       "prix": 299,
       "tailles": "Adulte 42 · Enfant 26 (autres pointures sur commande)",
-      "image": "assets/duo-corail.jpg",
+      "image": "/assets/duo-corail.jpg",
       "galerie": [
-        "assets/duo-corail.jpg"
+        "/assets/duo-corail.jpg"
       ],
       "description": "Paire adulte (42) et paire enfant (26) assorties — 299 DH la paire.",
       "bouton": "Commander ce duo",
@@ -574,9 +574,9 @@
       "nom": "Duo Parent & Enfant — Lavande",
       "prix": 299,
       "tailles": "Adulte 42 · Enfant 26 (autres pointures sur commande)",
-      "image": "assets/duo-lavande.jpg",
+      "image": "/assets/duo-lavande.jpg",
       "galerie": [
-        "assets/duo-lavande.jpg"
+        "/assets/duo-lavande.jpg"
       ],
       "description": "Paire adulte (42) et paire enfant (26) assorties — 299 DH la paire.",
       "bouton": "Commander ce duo",
@@ -587,11 +587,11 @@
       "nom": "Multicolore — Homme & Enfant",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/porte-multicolore-homme.jpg",
+      "image": "/assets/porte-multicolore-homme.jpg",
       "galerie": [
-        "assets/porte-multicolore-homme.jpg",
-        "assets/porte-multicolore-fille-1.jpg",
-        "assets/porte-multicolore-fille-2.jpg"
+        "/assets/porte-multicolore-homme.jpg",
+        "/assets/porte-multicolore-fille-1.jpg",
+        "/assets/porte-multicolore-fille-2.jpg"
       ],
       "description": "Daim rouge et tresses arc-en-ciel : le modèle multicolore, porté par les hommes comme par les enfants.",
       "bouton": "Commander ce modèle",
@@ -602,9 +602,9 @@
       "nom": "Damier du Sahara",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/sandale-damier.jpg",
+      "image": "/assets/sandale-damier.jpg",
       "galerie": [
-        "assets/sandale-damier.jpg"
+        "/assets/sandale-damier.jpg"
       ],
       "description": "Damier camel et chocolat tressé main, esprit désert.",
       "bouton": "Commander ce modèle",
@@ -615,9 +615,9 @@
       "nom": "Losanges Camel & Chocolat",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/sandale-losanges-camel.jpg",
+      "image": "/assets/sandale-losanges-camel.jpg",
       "galerie": [
-        "assets/sandale-losanges-camel.jpg"
+        "/assets/sandale-losanges-camel.jpg"
       ],
       "description": "Losanges camel et chocolat, tons chauds du désert.",
       "bouton": "Commander ce modèle",
@@ -628,9 +628,9 @@
       "nom": "Dunes en Dégradé",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/sandale-dunes-degrade.jpg",
+      "image": "/assets/sandale-dunes-degrade.jpg",
       "galerie": [
-        "assets/sandale-dunes-degrade.jpg"
+        "/assets/sandale-dunes-degrade.jpg"
       ],
       "description": "Dégradé de bruns, du sable clair au chocolat profond.",
       "bouton": "Commander ce modèle",
@@ -641,9 +641,9 @@
       "nom": "Arête du Sahara",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/sandale-arete.jpg",
+      "image": "/assets/sandale-arete.jpg",
       "galerie": [
-        "assets/sandale-arete.jpg"
+        "/assets/sandale-arete.jpg"
       ],
       "description": "Arête centrale camel et chocolat, finition tissée fine.",
       "bouton": "Commander ce modèle",
@@ -654,9 +654,9 @@
       "nom": "Rosace du Sahara",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/sandale-rosace.jpg",
+      "image": "/assets/sandale-rosace.jpg",
       "galerie": [
-        "assets/sandale-rosace.jpg"
+        "/assets/sandale-rosace.jpg"
       ],
       "description": "Beige naturel et grande rosace dorée tissée au centre.",
       "bouton": "Commander ce modèle",
@@ -667,9 +667,9 @@
       "nom": "Satin du Sahara",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/sandale-satin.jpg",
+      "image": "/assets/sandale-satin.jpg",
       "galerie": [
-        "assets/sandale-satin.jpg"
+        "/assets/sandale-satin.jpg"
       ],
       "description": "Blanc satiné tressé, élégance pure et lumineuse.",
       "bouton": "Commander ce modèle",
@@ -680,9 +680,9 @@
       "nom": "Duo du Sahara",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/sandale-duo.jpg",
+      "image": "/assets/sandale-duo.jpg",
       "galerie": [
-        "assets/sandale-duo.jpg"
+        "/assets/sandale-duo.jpg"
       ],
       "description": "Grille blanche et camel, duo de tons naturels.",
       "bouton": "Commander ce modèle",
@@ -693,9 +693,9 @@
       "nom": "Fil du Sahara",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/sandale-fil.jpg",
+      "image": "/assets/sandale-fil.jpg",
       "galerie": [
-        "assets/sandale-fil.jpg"
+        "/assets/sandale-fil.jpg"
       ],
       "description": "Crème et noir, bande centrale façon fermeture éclair.",
       "bouton": "Commander ce modèle",
@@ -706,9 +706,9 @@
       "nom": "Noir Classique",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/sandale-noir-classique.jpg",
+      "image": "/assets/sandale-noir-classique.jpg",
       "galerie": [
-        "assets/sandale-noir-classique.jpg"
+        "/assets/sandale-noir-classique.jpg"
       ],
       "description": "Le noir intemporel : la SAHARA classique dans sa version la plus pure.",
       "bouton": "Commander ce modèle",
@@ -719,9 +719,9 @@
       "nom": "Noir Zellige",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/sandale-noir-zellige.jpg",
+      "image": "/assets/sandale-noir-zellige.jpg",
       "galerie": [
-        "assets/sandale-noir-zellige.jpg"
+        "/assets/sandale-noir-zellige.jpg"
       ],
       "description": "Noir profond, étoile de zellige dorée sur la semelle intérieure.",
       "bouton": "Commander ce modèle",
@@ -732,9 +732,9 @@
       "nom": "Noir Dunes",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/sandale-noir-dunes.jpg",
+      "image": "/assets/sandale-noir-dunes.jpg",
       "galerie": [
-        "assets/sandale-noir-dunes.jpg"
+        "/assets/sandale-noir-dunes.jpg"
       ],
       "description": "Noir profond, lignes de dunes dorées sur la semelle intérieure.",
       "bouton": "Commander ce modèle",
@@ -745,9 +745,9 @@
       "nom": "Noir Porte Médiévale",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/sandale-noir-porte.jpg",
+      "image": "/assets/sandale-noir-porte.jpg",
       "galerie": [
-        "assets/sandale-noir-porte.jpg"
+        "/assets/sandale-noir-porte.jpg"
       ],
       "description": "Noir profond, arche de médina dorée sur la semelle intérieure.",
       "bouton": "Commander ce modèle",
@@ -758,9 +758,9 @@
       "nom": "Satin Noir",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/sandale-satin-noir.jpg",
+      "image": "/assets/sandale-satin-noir.jpg",
       "galerie": [
-        "assets/sandale-satin-noir.jpg"
+        "/assets/sandale-satin-noir.jpg"
       ],
       "description": "Noir satiné tressé main, la version habillée du classique.",
       "bouton": "Commander ce modèle",
@@ -771,9 +771,9 @@
       "nom": "Chevron du Désert",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/sandale-chevron.jpg",
+      "image": "/assets/sandale-chevron.jpg",
       "galerie": [
-        "assets/sandale-chevron.jpg"
+        "/assets/sandale-chevron.jpg"
       ],
       "description": "Chevrons noir et blanc, graphiques et intemporels.",
       "bouton": "Commander ce modèle",
@@ -784,9 +784,9 @@
       "nom": "Diagonale du Sahara",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/sandale-diagonale.jpg",
+      "image": "/assets/sandale-diagonale.jpg",
       "galerie": [
-        "assets/sandale-diagonale.jpg"
+        "/assets/sandale-diagonale.jpg"
       ],
       "description": "Diagonales noir et blanc, esprit tissage berbère.",
       "bouton": "Commander ce modèle",
@@ -797,9 +797,9 @@
       "nom": "La Noir & Blanc",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/sandale-la-noir-blanc.jpg",
+      "image": "/assets/sandale-la-noir-blanc.jpg",
       "galerie": [
-        "assets/sandale-la-noir-blanc.jpg"
+        "/assets/sandale-la-noir-blanc.jpg"
       ],
       "description": "Noir et blanc tressés, contraste couture.",
       "bouton": "Commander ce modèle",
@@ -810,9 +810,9 @@
       "nom": "Losanges Majorelle",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/sandale-losanges-majorelle.jpg",
+      "image": "/assets/sandale-losanges-majorelle.jpg",
       "galerie": [
-        "assets/sandale-losanges-majorelle.jpg"
+        "/assets/sandale-losanges-majorelle.jpg"
       ],
       "description": "Losanges bleu Majorelle et turquoise, fraîcheur de jardin.",
       "bouton": "Commander ce modèle",
@@ -823,11 +823,11 @@
       "nom": "L'Émeraude",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/sandale-emeraude-studio.jpg",
+      "image": "/assets/sandale-emeraude-studio.jpg",
       "galerie": [
-        "assets/sandale-emeraude-studio.jpg",
-        "assets/porte-emeraude.jpg",
-        "assets/sandale-emeraude.jpg"
+        "/assets/sandale-emeraude-studio.jpg",
+        "/assets/porte-emeraude.jpg",
+        "/assets/sandale-emeraude.jpg"
       ],
       "description": "Vert émeraude profond, rehaussé de touches crème — photographiée portée.",
       "bouton": "Commander ce modèle",
@@ -838,9 +838,9 @@
       "nom": "Éventail du Sahara",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/sandale-eventail.jpg",
+      "image": "/assets/sandale-eventail.jpg",
       "galerie": [
-        "assets/sandale-eventail.jpg"
+        "/assets/sandale-eventail.jpg"
       ],
       "description": "Éventail jaune soleil et camel, esprit estival.",
       "bouton": "Commander ce modèle",
@@ -851,10 +851,10 @@
       "nom": "La Champagne",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/porte-la-champagne.jpg",
+      "image": "/assets/porte-la-champagne.jpg",
       "galerie": [
-        "assets/porte-la-champagne.jpg",
-        "assets/sandale-la-champagne.jpg"
+        "/assets/porte-la-champagne.jpg",
+        "/assets/sandale-la-champagne.jpg"
       ],
       "description": "Tons champagne et dorés, chic et lumineuse — photographiée portée.",
       "bouton": "Commander ce modèle",
@@ -865,9 +865,9 @@
       "nom": "Vagues du Sahara",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/sandale-vagues.jpg",
+      "image": "/assets/sandale-vagues.jpg",
       "galerie": [
-        "assets/sandale-vagues.jpg"
+        "/assets/sandale-vagues.jpg"
       ],
       "description": "Vagues crème, terracotta et camel, douces et rythmées.",
       "bouton": "Commander ce modèle",
@@ -878,9 +878,9 @@
       "nom": "Losanges Rouge & Noir",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/sandale-losanges-rouge-noir.jpg",
+      "image": "/assets/sandale-losanges-rouge-noir.jpg",
       "galerie": [
-        "assets/sandale-losanges-rouge-noir.jpg"
+        "/assets/sandale-losanges-rouge-noir.jpg"
       ],
       "description": "Losanges rouge et noir, contraste fort et fier.",
       "bouton": "Commander ce modèle",
@@ -891,10 +891,10 @@
       "nom": "La Bordeaux",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/porte-la-bordeaux.jpg",
+      "image": "/assets/porte-la-bordeaux.jpg",
       "galerie": [
-        "assets/porte-la-bordeaux.jpg",
-        "assets/sandale-la-bordeaux.jpg"
+        "/assets/porte-la-bordeaux.jpg",
+        "/assets/sandale-la-bordeaux.jpg"
       ],
       "description": "Velours bordeaux profond, l'élégance du soir — photographiée portée.",
       "bouton": "Commander ce modèle",
@@ -905,9 +905,9 @@
       "nom": "Dentelle du Sahara",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/sandale-dentelle.jpg",
+      "image": "/assets/sandale-dentelle.jpg",
       "galerie": [
-        "assets/sandale-dentelle.jpg"
+        "/assets/sandale-dentelle.jpg"
       ],
       "description": "Dentelle rose poudré crochetée main, délicate et féminine.",
       "bouton": "Commander ce modèle",
@@ -918,12 +918,12 @@
       "nom": "La Douce",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "assets/porte-la-douce-1.jpg",
+      "image": "/assets/porte-la-douce-1.jpg",
       "galerie": [
-        "assets/porte-la-douce-1.jpg",
-        "assets/porte-la-douce-2.jpg",
-        "assets/porte-la-douce-3.jpg",
-        "assets/sandale-la-douce.jpg"
+        "/assets/porte-la-douce-1.jpg",
+        "/assets/porte-la-douce-2.jpg",
+        "/assets/porte-la-douce-3.jpg",
+        "/assets/sandale-la-douce.jpg"
       ],
       "description": "Rose poudré et pastels, la douceur en sandale — photographiée portée, aussi avec chaussettes assorties.",
       "bouton": "Commander ce modèle",
