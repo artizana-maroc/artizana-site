@@ -1,0 +1,61 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "assets/uploads"
+public_folder: "/assets/uploads"
+
+locale: fr
+
+collections:
+  - name: "sacs"
+    label: "Sacs"
+    files:
+      - name: "sacs"
+        label: "Liste des sacs"
+        file: "data/sacs.json"
+        fields:
+          - name: "sacs"
+            label: "Sacs"
+            widget: "list"
+            fields:
+              - { name: "nom", label: "Nom", widget: "string" }
+              - { name: "prix_classique", label: "Prix Classique (DH)", widget: "number", value_type: "int" }
+              - { name: "prix_mini", label: "Prix Mini (DH)", widget: "number", value_type: "int" }
+              - { name: "image_classique", label: "Photo Classique", widget: "image" }
+              - { name: "image_mini", label: "Photo Mini", widget: "image" }
+              - { name: "description", label: "Description", widget: "text" }
+              - { name: "badge", label: "Badge (optionnel, ex. Le Signature)", widget: "string", required: false }
+
+  - name: "sandales"
+    label: "Sandales"
+    files:
+      - name: "sandales"
+        label: "Liste des sandales"
+        file: "data/sandales.json"
+        fields:
+          - name: "sandales"
+            label: "Sandales"
+            widget: "list"
+            fields:
+              - name: "section"
+                label: "Section"
+                widget: "select"
+                options:
+                  - { label: "Les couleurs (photos réelles)", value: "couleurs" }
+                  - { label: "SAHARA Homme — modèle fermé tressé", value: "homme" }
+                  - { label: "SAHARA Homme — modèle classique porté", value: "portees-homme" }
+                  - { label: "SAHARA Femme — couleurs portées", value: "portees-femme" }
+                  - { label: "Duo, Couple & Famille", value: "duo-famille" }
+                  - { label: "Designs tissés", value: "designs" }
+              - { name: "nom", label: "Nom", widget: "string" }
+              - { name: "prix", label: "Prix (DH)", widget: "number", value_type: "int" }
+              - { name: "tailles", label: "Pointures", widget: "string" }
+              - { name: "image", label: "Photo principale", widget: "image" }
+              - name: "galerie"
+                label: "Galerie photos"
+                widget: "list"
+                field: { name: "photo", label: "Photo", widget: "image" }
+              - { name: "description", label: "Description", widget: "text" }
+              - { name: "bouton", label: "Texte du bouton", widget: "string" }
+              - { name: "lien_whatsapp", label: "Lien WhatsApp (optionnel — vide = lien automatique)", widget: "string", required: false }
