@@ -57,6 +57,17 @@ section{padding:3.5rem 0}
 }
 .section-head .kicker{text-align:center}
 
+/* ---------- Video showcase (sandales / sacs) ---------- */
+.video-showcase{max-width:920px;margin:0 auto}
+.video-showcase .section-head{margin-bottom:1.4rem}
+.video-frame{
+  border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--gold-pale);box-shadow:var(--shadow-lg);
+  background:#000;line-height:0;
+}
+.video-frame video{width:100%;height:auto;display:block;aspect-ratio:16/9}
+.video-note{text-align:center;color:var(--muted);font-size:.9rem;margin-top:.8rem}
+
 /* ---------- Header ---------- */
 .site-header{
   position:sticky;top:0;z-index:100;
