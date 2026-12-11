@@ -711,8 +711,9 @@
       "nom": "SAHARA Homme Classique — Jaune Sahara",
       "prix": 299,
       "tailles": "EU 30 à 45",
-      "image": "/assets/porte-homme-jaune-1.jpg",
+      "image": "/assets/homme-classique-jaune-sahara-position.jpg",
       "galerie": [
+        "/assets/homme-classique-jaune-sahara-position.jpg",
         "/assets/porte-homme-jaune-1.jpg",
         "/assets/porte-homme-jaune-2.jpg",
         "/assets/porte-homme-jaune-3.jpg"
