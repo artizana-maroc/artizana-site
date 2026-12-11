@@ -236,6 +236,118 @@
     },
     {
       "section": "femmes",
+      "groupe": "speciaux",
+      "nom": "La Lacée — Noir & Or",
+      "prix": 329,
+      "tailles": "30–45",
+      "image": "/assets/femme-la-lacee-noir-or-studio.jpg",
+      "galerie": [
+        "/assets/femme-la-lacee-noir-or-studio.jpg"
+      ],
+      "description": "La Lacée noir et or : sandale à laçage qui se noue autour de la cheville, languettes en daim noir et or et bride d’orteil assortie, semelle cuir. 329 DH la paire.",
+      "bouton": "Commander ce modèle",
+      "lien_whatsapp": "https://wa.me/212708960628?text=Bonjour%20Artizana%2C%20je%20veux%20commander%20la%20La%20Lac%C3%A9e%20%E2%80%94%20Noir%20%26%20Or%20%28329%20DH%20la%20paire%29.%0APointure%20%3A%20%0AMerci%20%21"
+    },
+    {
+      "section": "femmes",
+      "groupe": "speciaux",
+      "nom": "La Lacée — Rouge & Noir",
+      "prix": 329,
+      "tailles": "30–45",
+      "image": "/assets/femme-la-lacee-rouge-noir-studio.jpg",
+      "galerie": [
+        "/assets/femme-la-lacee-rouge-noir-studio.jpg"
+      ],
+      "description": "La Lacée rouge profond et noir : sandale à laçage qui se noue autour de la cheville, languettes en daim rouge profond et noir et bride d’orteil assortie, semelle cuir. 329 DH la paire.",
+      "bouton": "Commander ce modèle",
+      "lien_whatsapp": "https://wa.me/212708960628?text=Bonjour%20Artizana%2C%20je%20veux%20commander%20la%20La%20Lac%C3%A9e%20%E2%80%94%20Rouge%20%26%20Noir%20%28329%20DH%20la%20paire%29.%0APointure%20%3A%20%0AMerci%20%21"
+    },
+    {
+      "section": "femmes",
+      "groupe": "speciaux",
+      "nom": "La Lacée — Bleu & Blanc",
+      "prix": 329,
+      "tailles": "30–45",
+      "image": "/assets/femme-la-lacee-bleu-blanc-studio.jpg",
+      "galerie": [
+        "/assets/femme-la-lacee-bleu-blanc-studio.jpg"
+      ],
+      "description": "La Lacée bleu roi et blanc : sandale à laçage qui se noue autour de la cheville, languettes en daim bleu roi et blanc et bride d’orteil assortie, semelle cuir. 329 DH la paire.",
+      "bouton": "Commander ce modèle",
+      "lien_whatsapp": "https://wa.me/212708960628?text=Bonjour%20Artizana%2C%20je%20veux%20commander%20la%20La%20Lac%C3%A9e%20%E2%80%94%20Bleu%20%26%20Blanc%20%28329%20DH%20la%20paire%29.%0APointure%20%3A%20%0AMerci%20%21"
+    },
+    {
+      "section": "femmes",
+      "groupe": "speciaux",
+      "nom": "La Lacée — Camel & Chocolat",
+      "prix": 329,
+      "tailles": "30–45",
+      "image": "/assets/femme-la-lacee-camel-chocolat-studio.jpg",
+      "galerie": [
+        "/assets/femme-la-lacee-camel-chocolat-studio.jpg"
+      ],
+      "description": "La Lacée camel et chocolat : sandale à laçage qui se noue autour de la cheville, languettes en daim camel et chocolat et bride d’orteil assortie, semelle cuir. 329 DH la paire.",
+      "bouton": "Commander ce modèle",
+      "lien_whatsapp": "https://wa.me/212708960628?text=Bonjour%20Artizana%2C%20je%20veux%20commander%20la%20La%20Lac%C3%A9e%20%E2%80%94%20Camel%20%26%20Chocolat%20%28329%20DH%20la%20paire%29.%0APointure%20%3A%20%0AMerci%20%21"
+    },
+    {
+      "section": "femmes",
+      "groupe": "speciaux",
+      "nom": "La Lacée — Fuchsia & Violet",
+      "prix": 329,
+      "tailles": "30–45",
+      "image": "/assets/femme-la-lacee-fuchsia-violet-studio.jpg",
+      "galerie": [
+        "/assets/femme-la-lacee-fuchsia-violet-studio.jpg"
+      ],
+      "description": "La Lacée fuchsia et violet : sandale à laçage qui se noue autour de la cheville, languettes en daim fuchsia et violet et bride d’orteil assortie, semelle cuir. 329 DH la paire.",
+      "bouton": "Commander ce modèle",
+      "lien_whatsapp": "https://wa.me/212708960628?text=Bonjour%20Artizana%2C%20je%20veux%20commander%20la%20La%20Lac%C3%A9e%20%E2%80%94%20Fuchsia%20%26%20Violet%20%28329%20DH%20la%20paire%29.%0APointure%20%3A%20%0AMerci%20%21"
+    },
+    {
+      "section": "femmes",
+      "groupe": "speciaux",
+      "nom": "La Lacée — Sauge & Blanc",
+      "prix": 329,
+      "tailles": "30–45",
+      "image": "/assets/femme-la-lacee-sauge-blanc-studio.jpg",
+      "galerie": [
+        "/assets/femme-la-lacee-sauge-blanc-studio.jpg"
+      ],
+      "description": "La Lacée sauge et blanc : sandale à laçage qui se noue autour de la cheville, languettes en daim sauge et blanc et bride d’orteil assortie, semelle cuir. 329 DH la paire.",
+      "bouton": "Commander ce modèle",
+      "lien_whatsapp": "https://wa.me/212708960628?text=Bonjour%20Artizana%2C%20je%20veux%20commander%20la%20La%20Lac%C3%A9e%20%E2%80%94%20Sauge%20%26%20Blanc%20%28329%20DH%20la%20paire%29.%0APointure%20%3A%20%0AMerci%20%21"
+    },
+    {
+      "section": "femmes",
+      "groupe": "speciaux",
+      "nom": "La Lacée — Corail & Beige",
+      "prix": 329,
+      "tailles": "30–45",
+      "image": "/assets/femme-la-lacee-corail-beige-studio.jpg",
+      "galerie": [
+        "/assets/femme-la-lacee-corail-beige-studio.jpg"
+      ],
+      "description": "La Lacée corail et beige : sandale à laçage qui se noue autour de la cheville, languettes en daim corail et beige et bride d’orteil assortie, semelle cuir. 329 DH la paire.",
+      "bouton": "Commander ce modèle",
+      "lien_whatsapp": "https://wa.me/212708960628?text=Bonjour%20Artizana%2C%20je%20veux%20commander%20la%20La%20Lac%C3%A9e%20%E2%80%94%20Corail%20%26%20Beige%20%28329%20DH%20la%20paire%29.%0APointure%20%3A%20%0AMerci%20%21"
+    },
+    {
+      "section": "femmes",
+      "groupe": "speciaux",
+      "nom": "La Lacée — Bordeaux & Or",
+      "prix": 329,
+      "tailles": "30–45",
+      "image": "/assets/femme-la-lacee-bordeaux-or-studio.jpg",
+      "galerie": [
+        "/assets/femme-la-lacee-bordeaux-or-studio.jpg"
+      ],
+      "description": "La Lacée bordeaux et or : sandale à laçage qui se noue autour de la cheville, languettes en daim bordeaux et or et bride d’orteil assortie, semelle cuir. 329 DH la paire.",
+      "bouton": "Commander ce modèle",
+      "lien_whatsapp": "https://wa.me/212708960628?text=Bonjour%20Artizana%2C%20je%20veux%20commander%20la%20La%20Lac%C3%A9e%20%E2%80%94%20Bordeaux%20%26%20Or%20%28329%20DH%20la%20paire%29.%0APointure%20%3A%20%0AMerci%20%21"
+    },
+    {
+      "section": "femmes",
       "nom": "SAHARA Femme — Sauge",
       "prix": 299,
       "tailles": "EU 30 à 45",
