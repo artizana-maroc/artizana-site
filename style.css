@@ -372,3 +372,16 @@ section{padding:3.5rem 0}
 .card.femme .ph{aspect-ratio:4/5;background:#f6efe3}
 .card.femme .thumbs img{width:56px;height:56px}
 .card .thumbs img.on{border-color:var(--gold);opacity:1}
+
+/* ---------- Mobile : accueil rangé et compact ---------- */
+@media (max-width:639px){
+  .prices-strip{font-size:.68rem;letter-spacing:.04em;line-height:1.55;padding:.5rem .7rem}
+  .hero{padding:1.7rem 0 2.3rem}
+  .hero .kicker{font-size:.65rem;letter-spacing:.26em;margin-bottom:.55rem}
+  .hero h1{font-size:1.85rem;line-height:1.28;margin-bottom:.75rem}
+  .hero .lead{font-size:.96rem;line-height:1.58;margin-bottom:1.25rem}
+  .video-note{font-size:.82rem}
+  section{padding:2.4rem 0}
+  .section-head{margin-bottom:1.6rem}
+  .section-head h2{font-size:1.6rem}
+}
