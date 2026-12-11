@@ -100,94 +100,70 @@
       "badge": "Nouveau"
     },
     {
-      "nom": "Maroc Royal Chic",
-      "collection": "drapeau",
-      "prix_classique": 449,
-      "prix_mini": 349,
-      "image_classique": "/assets/royal-chic.jpg",
-      "image_mini": "/assets/royal-chic-mini.jpg",
-      "description": "Panneau bordeaux profond, étoile verte cerclée d'or, coins en zellige doré et anses dorées. Le chic royal, en raphia naturel.",
-      "badge": ""
+      "nom": "Stark Class Héritage — Noir",
+      "collection": "stark",
+      "prix_unique": 899,
+      "prix_classique": 899,
+      "prix_mini": 899,
+      "image_classique": "/assets/stark-heritage-noir.jpg",
+      "image_mini": "/assets/stark-heritage-noir.jpg",
+      "description": "Le sac qui porte le Maroc avec classe. Corps noir en crochet relief, panneau blanc, étoile marocaine verte en contour travaillée au crochet, bordures bobble blanches, anse tressée noir-blanc-vert et pompon assorti. Pièce numérotée, faite main sur commande, livrée avec sa pochette assortie et la carte signée de l'artisane.",
+      "badge": "Édition limitée"
     },
     {
-      "nom": "La Carte du Maroc",
-      "collection": "drapeau",
-      "prix_classique": 449,
-      "prix_mini": 349,
-      "image_classique": "/assets/carte.jpg",
-      "image_mini": "/assets/carte-mini.jpg",
-      "description": "La carte du Royaume remplie du rouge du drapeau, contour doré, étoile verte posée au cœur du pays. Un seul sac, tout un pays.",
-      "badge": "Le Signature"
+      "nom": "Stark Class Héritage — Rouge",
+      "collection": "stark",
+      "prix_unique": 899,
+      "prix_classique": 899,
+      "prix_mini": 899,
+      "image_classique": "/assets/stark-heritage-rouge.jpg",
+      "image_mini": "/assets/stark-heritage-rouge.jpg",
+      "description": "Les couleurs du Maroc, en pièce de luxe. Corps et rabat rouges en crochet relief, panneau blanc, étoile marocaine verte en contour, bordures bobble blanches, anse tressée rouge-blanc-vert et pompon assorti. Pièce numérotée, faite main sur commande, livrée avec sa pochette assortie et la carte signée de l'artisane.",
+      "badge": "Édition limitée"
     },
     {
-      "nom": "Le Maroc dans le Cœur",
-      "collection": "drapeau",
-      "prix_classique": 449,
-      "prix_mini": 349,
-      "image_classique": "/assets/coeur.jpg",
-      "image_mini": "/assets/coeur-mini.jpg",
-      "description": "Un grand cœur rouge rempli comme le drapeau, l'étoile verte en son centre, entouré de rayons dorés. Pour celles qui portent leur pays dans le cœur.",
-      "badge": ""
+      "nom": "Stark Class Zellige",
+      "collection": "stark",
+      "prix_unique": 1199,
+      "prix_classique": 1199,
+      "prix_mini": 1199,
+      "image_classique": "/assets/stark-zellige.jpg",
+      "image_mini": "/assets/stark-zellige.jpg",
+      "description": "Bleu nuit, vert émeraude et crème. Rabat arrondi en motifs zellige au crochet, étoile à huit branches, corps en torsades, bordures bobble crème, anse tressée et pompon. Des heures de travail au crochet fin, pour une pièce qu'on ne voit nulle part ailleurs.",
+      "badge": "Premium"
     },
     {
-      "nom": "Le Médaillon",
-      "collection": "drapeau",
-      "prix_classique": 449,
-      "prix_mini": 349,
-      "image_classique": "/assets/medaillon.jpg",
-      "image_mini": "/assets/medaillon-mini.jpg",
-      "description": "Un médaillon rouge façon emblème de luxe, double anneau doré, grande étoile verte au centre et pointes de zellige dorées tout autour.",
-      "badge": ""
+      "nom": "Stark Class Rosace",
+      "collection": "stark",
+      "prix_unique": 1199,
+      "prix_classique": 1199,
+      "prix_mini": 1199,
+      "image_classique": "/assets/stark-rosace.jpg",
+      "image_mini": "/assets/stark-rosace.jpg",
+      "description": "Grande rosace ajourée au crochet sur le rabat, guirlande de feuilles vertes tout autour du corps, torsades bleu nuit, bordures bobble crème et double pompon. Le modèle le plus travaillé de la collection, fait main sur commande.",
+      "badge": "Premium"
     },
     {
-      "nom": "Le Drapeau Royal",
-      "collection": "drapeau",
-      "prix_classique": 449,
-      "prix_mini": 349,
-      "image_classique": "/assets/drapeau-royal.jpg",
-      "image_mini": "/assets/drapeau-royal-mini.jpg",
-      "description": "Le petit drapeau marocain qui flotte sur son mât doré, dans un fin cadre ovale, surmonté d'une couronne dorée. Fier et délicat.",
-      "badge": ""
+      "nom": "Stark Class Maroc — Pièce de collection",
+      "collection": "stark",
+      "prix_unique": 6000,
+      "prix_classique": 6000,
+      "prix_mini": 6000,
+      "image_classique": "/assets/stark-maroc-collection.jpg",
+      "image_mini": "/assets/stark-maroc-collection.jpg",
+      "description": "Une œuvre qui représente le Maroc, entièrement au crochet : étoile verte en contour, carte du Maroc, motifs zellige ajourés et « المغرب • MAROC » travaillés dans le fil. Pièce numérotée en édition très limitée, faite main sur commande, livrée en coffret avec certificat signé par l'artisane.",
+      "badge": "Pièce de collection"
     },
     {
-      "nom": "L'Essentiel",
-      "collection": "drapeau",
-      "prix_classique": 449,
-      "prix_mini": 349,
-      "image_classique": "/assets/essentiel.jpg",
-      "image_mini": "/assets/essentiel-mini.jpg",
-      "description": "Une seule grande étoile verte au centre, un fin cercle doré autour, rien d'autre. Simple, mais chargé de sens.",
-      "badge": ""
-    },
-    {
-      "nom": "MAGHRIB",
-      "collection": "drapeau",
-      "prix_classique": 449,
-      "prix_mini": 349,
-      "image_classique": "/assets/maghrib.jpg",
-      "image_mini": "/assets/maghrib-mini.jpg",
-      "description": "Le mot MAGHRIB en grandes lettres dorées, encadré de deux fines lignes rouges, une petite étoile verte au-dessus. Une déclaration, tout simplement.",
-      "badge": ""
-    },
-    {
-      "nom": "Le Royal — Noir & Or",
-      "collection": "drapeau",
-      "prix_classique": 449,
-      "prix_mini": 349,
-      "image_classique": "/assets/royal-noir-or.jpg",
-      "image_mini": "/assets/royal-noir-or-mini.jpg",
-      "description": "Panneau noir profond, grande étoile dorée, petite étoile émeraude en son centre et couronne dorée. Le soir, les grandes occasions. (Le Mini se porte sans couronne.)",
-      "badge": ""
-    },
-    {
-      "nom": "Le Zellige Royal — Émeraude & Or",
-      "collection": "drapeau",
-      "prix_classique": 449,
-      "prix_mini": 349,
-      "image_classique": "/assets/zellige-royal.jpg",
-      "image_mini": "/assets/zellige-royal-mini.jpg",
-      "description": "Panneau émeraude, grande étoile de zellige dorée à huit branches, petite étoile rouge du drapeau en son centre. L'art du zellige, à porter.",
-      "badge": ""
+      "nom": "Stark Class Croissant — Pièce de collection",
+      "collection": "stark",
+      "prix_unique": 6000,
+      "prix_classique": 6000,
+      "prix_mini": 6000,
+      "image_classique": "/assets/stark-croissant-collection.jpg",
+      "image_mini": "/assets/stark-croissant-collection.jpg",
+      "description": "Forme croissant, ivoire, vert émeraude et fil doré au crochet. Grande étoile zellige verte au centre, dentelle ajourée, feuilles et petites grenades au crochet, grands pompons. Le Maroc par ses motifs, en pièce de collection numérotée, livrée en coffret avec certificat signé par l'artisane.",
+      "badge": "Pièce de collection"
     }
   ]
 }

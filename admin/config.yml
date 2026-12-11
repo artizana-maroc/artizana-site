@@ -26,8 +26,8 @@ collections:
                 widget: "select"
                 options:
                   - { label: "Crochet (en premier, prix unique)", value: "crochet" }
-                  - { label: "Drapeau (Classique / Mini)", value: "drapeau" }
-              - { name: "prix_unique", label: "Prix unique (DH) — sacs Crochet seulement, laisser vide pour les drapeaux", widget: "number", value_type: "int", required: false }
+                  - { label: "Stark Class (premium, prix unique)", value: "stark" }
+              - { name: "prix_unique", label: "Prix unique (DH) — sacs Crochet et Stark Class", widget: "number", value_type: "int", required: false }
               - { name: "prix_classique", label: "Prix Classique (DH)", widget: "number", value_type: "int" }
               - { name: "prix_mini", label: "Prix Mini (DH)", widget: "number", value_type: "int" }
               - { name: "image_classique", label: "Photo Classique", widget: "image" }
