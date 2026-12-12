@@ -385,3 +385,56 @@ section{padding:3.5rem 0}
   .section-head{margin-bottom:1.6rem}
   .section-head h2{font-size:1.6rem}
 }
+
+/* ============================================================
+   PREMIUM LAYER — Emma 2026-12-12
+   Ivoire chaud, or antique, argile profonde. Luxe artisanal.
+   ============================================================ */
+:root{
+  --bg:#fbf7ee;--bg-soft:#f4ead6;--ink:#241c14;--muted:#7d6c55;
+  --clay:#9a4a24;--clay-dark:#6f3216;--gold:#a87c2f;--gold-soft:#c9a227;
+  --gold-pale:#e3cf9a;--line:#e8dcc0;--radius:20px;
+  --shadow:0 10px 34px rgba(90,60,25,.10);
+  --shadow-lg:0 26px 60px rgba(90,60,25,.18);
+}
+body{background:
+  radial-gradient(1100px 520px at 50% -120px,rgba(201,162,39,.16),transparent 65%),
+  linear-gradient(180deg,#fdfaf2,var(--bg) 340px)}
+::selection{background:var(--gold-pale);color:var(--ink)}
+.site-header{background:rgba(251,247,238,.88);backdrop-filter:blur(14px);border-bottom:1px solid rgba(168,124,47,.35)}
+.wordmark{letter-spacing:.34em}
+.prices-strip{background:linear-gradient(90deg,#3d2412,#6f3216 45%,#3d2412);color:#f0dfae;letter-spacing:.14em}
+.kicker{color:var(--gold);letter-spacing:.44em}
+.kicker::after{content:"";display:block;width:64px;height:1px;margin:.65rem auto 0;background:linear-gradient(90deg,transparent,var(--gold-soft),transparent)}
+.hero{background:transparent;padding-top:3.6rem}
+.hero h1{font-size:2.7rem;letter-spacing:.01em}
+.hero h1 em{color:var(--clay)}
+.section-head h2{font-size:2.25rem}
+.video-frame,.hero-photo,.product-hero .photo,.gallery .photo{
+  border:1px solid rgba(168,124,47,.55);border-radius:22px;
+  box-shadow:0 0 0 6px #fffdf7,0 0 0 7px rgba(168,124,47,.35),var(--shadow-lg)}
+.btn{letter-spacing:.06em;box-shadow:0 12px 26px rgba(111,50,22,.18)}
+.btn-clay{background:linear-gradient(135deg,#b35a2e,var(--clay-dark))}
+.btn-clay:hover{background:linear-gradient(135deg,#c06536,#7e3a1a)}
+.btn-outline{border-color:rgba(168,124,47,.7);color:var(--clay-dark);background:rgba(255,253,247,.7)}
+.btn-wa{background:linear-gradient(135deg,#27c25f,#178a43);box-shadow:0 14px 30px rgba(23,138,67,.28)}
+.btn-choose{background:linear-gradient(135deg,#0e7d59,#07503a);border-radius:14px;letter-spacing:.05em}
+.card,.univers-card,.value,.step,.size-card,.faq details{
+  border:1px solid rgba(168,124,47,.28);border-radius:20px;background:linear-gradient(180deg,#fffefb,#fffaf0)}
+.card:hover,.univers-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:rgba(168,124,47,.6)}
+.card .ph img{transition:transform .6s ease}
+.card:hover .ph img{transform:scale(1.06)}
+.card h3,.univers-card h3{letter-spacing:.02em}
+.badge{background:linear-gradient(135deg,#d9b84a,#a87c2f);letter-spacing:.2em;padding:.32rem .8rem}
+.price-line b,.univers-card .from{color:var(--clay-dark)}
+.price-box{background:linear-gradient(180deg,#fffaf0,#f4ead6);border:1px solid rgba(168,124,47,.5);border-radius:18px;box-shadow:var(--shadow)}
+.price-box .main{font-size:2.15rem;color:var(--clay-dark)}
+.spec-list li::before{color:var(--gold)}
+.order-form{border:1px solid rgba(168,124,47,.5);border-radius:22px;box-shadow:var(--shadow-lg);background:linear-gradient(180deg,#fffefb,#fffaf0)}
+.order-form select,.order-form input[type="text"],.order-form input[type="tel"]{border-radius:12px;border-color:#d9c491}
+.chips a{border-color:rgba(168,124,47,.45);box-shadow:0 6px 18px rgba(90,60,25,.07)}
+.story{background:linear-gradient(180deg,var(--bg-soft),#efe2c8)}
+.site-footer{background:linear-gradient(180deg,#2b2015,#1c150e);border-top:3px solid var(--gold-soft)}
+@media (min-width:640px){.hero h1{font-size:3.4rem}.section-head h2{font-size:2.6rem}}
+@media (min-width:1024px){.hero h1{font-size:3.9rem}.product-hero h1{font-size:3rem}}
+@media (max-width:639px){.hero h1{font-size:2.05rem}.section-head h2{font-size:1.8rem}}
