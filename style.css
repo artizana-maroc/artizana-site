@@ -438,3 +438,8 @@ body{background:
 @media (min-width:640px){.hero h1{font-size:3.4rem}.section-head h2{font-size:2.6rem}}
 @media (min-width:1024px){.hero h1{font-size:3.9rem}.product-hero h1{font-size:3rem}}
 @media (max-width:639px){.hero h1{font-size:2.05rem}.section-head h2{font-size:1.8rem}}
+
+/* Fix photo sacs accueil (Emma 2026-12-12) : cadre portrait, sac entier visible */
+.univers-card .ph{aspect-ratio:4/5}
+.univers-card .ph img{object-position:center}
+.univers-card .go{display:block}
