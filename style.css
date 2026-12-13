@@ -452,3 +452,5 @@ body{background:
 .card:hover{transform:translateY(-4px)}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid rgba(176,141,62,.8);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+.kicker{color:#8a6a14!important}
+.badge{background:#8a6a14!important;color:#fff!important}
