@@ -443,3 +443,12 @@ body{background:
 .univers-card .ph{aspect-ratio:4/5}
 .univers-card .ph img{object-position:center}
 .univers-card .go{display:block}
+
+/* UI/UX Pro Max pass (Emma 2026-12-13) — luxury artisan e-commerce,
+   ivory/gold kept: 44px targets, focus, card lift, reduced motion */
+.btn,.btn-wa,.btn-clay,.btn-outline,.btn-choose,.chips>*{min-height:44px}
+.btn,.btn-wa,.btn-clay,.btn-outline{display:inline-flex;align-items:center;justify-content:center}
+.card{transition:transform .25s ease,box-shadow .25s ease}
+.card:hover{transform:translateY(-4px)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid rgba(176,141,62,.8);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
